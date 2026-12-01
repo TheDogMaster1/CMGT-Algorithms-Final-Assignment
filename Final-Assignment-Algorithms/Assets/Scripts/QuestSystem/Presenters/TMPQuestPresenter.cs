@@ -7,13 +7,14 @@ public class TMPQuestPresenter : AbstractQuestPresenter
     private TextMeshProUGUI questText;
     public override void PresentQuest(QuestProgress questProgress)
     {
-        Debug.Log("got the action, the quest is " + questProgress.quest);
         if(questProgress.quest == null)
         {
             questText.text = "No quest selected.";
+            Debug.Log("Got the action, no quest selected for now");
             return;
         }
         questText.text = questProgress.quest.questName + "\n";
+        Debug.Log("got the action, the quest is " + questProgress.quest);
         foreach (var objective in questProgress.objectives)
         {
             questText.text += objective.description + " (" + objective.currentAmount + "/" + objective.neededAmount + ")\n";

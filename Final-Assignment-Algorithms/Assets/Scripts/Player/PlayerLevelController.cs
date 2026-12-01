@@ -33,9 +33,20 @@ public class PlayerLevelController : MonoBehaviour
 
     private void OnEnemyDeath(EnemyDieEvent enemyDieEvent)
     {
+        ChangeXp(enemyDieEvent.enemy.Xp);
+    }
+
+    private void OnQuestComplete(Quest quest)
+    {
+        Debug.Log($"handed in quest with {quest.reward.xp}");
+        ChangeXp(quest.reward.xp);
+    }
+
+    private void ChangeXp(int xp)
+    {
         if (currentLevel <= levelXpRequirements.Length)
         {
-            currentXp += enemyDieEvent.enemy.Xp;
+            currentXp += xp;
 
             int previousLevel = currentLevel;
 
@@ -75,11 +86,13 @@ public class PlayerLevelController : MonoBehaviour
     private void OnEnable()
     {
         EventBus<EnemyDieEvent>.OnEventPublished += OnEnemyDeath;
+        QuestObject.onQuestComplete += OnQuestComplete;
     }
 
     private void OnDisable()
     {
         EventBus<EnemyDieEvent>.OnEventPublished -= OnEnemyDeath;
+        QuestObject.onQuestComplete -= OnQuestComplete;
     }
 
 }

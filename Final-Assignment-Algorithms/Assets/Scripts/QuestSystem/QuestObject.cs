@@ -1,9 +1,12 @@
+using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class QuestObject : MonoBehaviour
 {
+    public static event Action<Quest> onQuestComplete;
+
     [SerializeField]
     private Quest quest;
 
@@ -23,12 +26,25 @@ public class QuestObject : MonoBehaviour
         EventBus<NewQuestChosenEvent>.OnEventPublished += UpdateButtons;
     }
 
+    private void OnDisable()
+    {
+        EventBus<NewQuestChosenEvent>.OnEventPublished -= UpdateButtons;
+    }
+
     public void Init(Quest pQuest)
     {
         quest = pQuest;
         questTitle.text = quest.questName;
         questDescription.text = quest.questDescription;
-        UpdateButtons(new NewQuestChosenEvent(QuestController.Instance.GetCurrentQuest().quest));
+        SetButtonToAccept();
+        if (QuestController.Instance.GetCurrentQuest().quest != null && QuestController.Instance.GetCurrentQuest().questID == pQuest.questID)
+        {
+            SetButtonToAbandon();
+        }
+        if (QuestController.Instance.IsQuestComplete(quest))
+        {
+            SetButtonToHandIn();
+        }
     }
 
     public void ChooseQuest()
@@ -41,6 +57,15 @@ public class QuestObject : MonoBehaviour
     {
         EventBus<NewQuestChosenEvent>.Publish(new NewQuestChosenEvent(null));
         QuestController.Instance.SetQuest(null);
+    }
+
+    public void HandInQuest()
+    {
+        EventBus<NewQuestChosenEvent>.Publish(new NewQuestChosenEvent(null));
+        QuestController.Instance.SetQuest(null);
+        quest.isComplete = true;
+        onQuestComplete?.Invoke(quest);
+        Destroy(gameObject);
     }
 
     public void UpdateButtons(NewQuestChosenEvent newQuestEvent)

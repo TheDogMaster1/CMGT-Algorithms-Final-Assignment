@@ -7,44 +7,73 @@ public class QuestController : MonoBehaviour
     [SerializeField]
     private QuestProgress currentQuest;
 
+    [SerializeField]
+    private IntValue money;
+
     public static event Action<QuestProgress> updateQuestProgress;
 
     private void Awake()
     {
         if (Instance == null) Instance = this;
         else Destroy(gameObject);
-        EventBus<EnemyDieEvent>.OnEventPublished += UpdateEnemyProgress;
     }
 
-    public void SetQuest(Quest quest)
+    private void OnEnable()
     {
-        if (currentQuest.quest == null || currentQuest.questID != quest.questID)
+        EventBus<EnemyDieEvent>.OnEventPublished += UpdateEnemyProgress;
+        money.onValueChange += UpdateGoldProgress;
+    }
+
+    private void OnDisable()
+    {
+        EventBus<EnemyDieEvent>.OnEventPublished -= UpdateEnemyProgress;
+        money.onValueChange -= UpdateGoldProgress;
+    }
+
+    public void SetQuest(Quest pQuest)
+    {
+        if (currentQuest.quest == null || pQuest == null || currentQuest.questID != pQuest.questID)
         {
-            currentQuest = new QuestProgress(quest);
+            currentQuest = new QuestProgress(pQuest);
             updateQuestProgress?.Invoke(currentQuest);
         }
     }
 
-    public void UpdateEnemyProgress(EnemyDieEvent enemyDieEvent)
+    private void UpdateEnemyProgress(EnemyDieEvent enemyDieEvent)
     {
         if (currentQuest.quest == null) return;
         foreach (var objective in currentQuest.objectives)
         {
             if (objective.type != EObjectiveType.killEnemies || int.Parse(objective.objectiveID) != enemyDieEvent.enemy.ID || objective.isCompleted) continue;
-            UpdateProgress(objective);
+            objective.currentAmount++;
+            updateQuestProgress?.Invoke(currentQuest);
         }
     }
 
-    private void UpdateProgress(QuestObjective objective)
+    private void UpdateGoldProgress(int valueChange)
     {
-        if (objective.isCompleted) return;
-        objective.currentAmount++;
-        updateQuestProgress?.Invoke(currentQuest);
+        if (currentQuest.quest == null) return;
+        foreach (var objective in currentQuest.objectives)
+        {
+            if (objective.type != EObjectiveType.collectGold || objective.isCompleted) continue;
+            objective.currentAmount += valueChange;
+            updateQuestProgress?.Invoke(currentQuest);
+        }
     }
 
     public QuestProgress GetCurrentQuest()
     {
         return currentQuest;
+    }
+
+    public bool IsQuestComplete(Quest quest)
+    {
+        if (currentQuest.quest == null || currentQuest.questID != quest.questID) return false;
+        foreach (var objective in currentQuest.objectives)
+        {
+            if (!objective.isCompleted) return false;
+        }
+        return true;
     }
 
     private void Update()
@@ -54,7 +83,9 @@ public class QuestController : MonoBehaviour
             if (currentQuest == null) return;
             foreach (var objective in currentQuest.objectives)
             {
-                UpdateProgress(objective);
+                if (objective.isCompleted) continue;
+                objective.currentAmount++;
+                updateQuestProgress?.Invoke(currentQuest);
             }
         }
     }

@@ -31,10 +31,15 @@ public class QuestGiver : MonoBehaviour
                 Debug.LogError("No Quest has been set!");
                 return;
             }
+            else if (quest.isComplete)
+            {
+                continue;
+            }
             QuestObject questObject = Instantiate(questUIPrefab, questsParent).GetComponent<QuestObject>();
             questObject.Init(quest);
         }
     }
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
         insideRadius = true;

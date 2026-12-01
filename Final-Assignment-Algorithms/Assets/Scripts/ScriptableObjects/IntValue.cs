@@ -16,12 +16,12 @@ public class IntValue : ScriptableObject
             if (_value != value)
             {
                 _value = value;
-                onValueChange?.Invoke();
+                onValueChange?.Invoke(value - _value);
             }
         }
     }
 
-    public Action onValueChange;
+    public Action<int> onValueChange;
 
     private void OnEnable()
     {

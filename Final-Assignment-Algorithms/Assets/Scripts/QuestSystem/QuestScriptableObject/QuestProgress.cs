@@ -10,7 +10,7 @@ public class QuestProgress
     {
         quest = pQuest;
         objectives = new List<QuestObjective>();
-
+        if (quest == null) return;
         foreach (var obj in quest.objectives)
         {
             objectives.Add(new QuestObjective
@@ -23,8 +23,6 @@ public class QuestProgress
             });
         }
     }
-
-    public bool allObjectivesComplete => objectives.TrueForAll(o => o.isCompleted);
 
     public string questID => quest.questID;
 }

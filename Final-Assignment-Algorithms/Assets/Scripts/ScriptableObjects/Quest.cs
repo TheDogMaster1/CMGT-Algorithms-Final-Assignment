@@ -11,6 +11,8 @@ public class Quest : ScriptableObject
     public string questName;
     public string questDescription;
     public List<QuestObjective> objectives;
+    public Reward reward;
+    public bool isComplete = false;
 
     private void OnValidate()
     {
@@ -18,6 +20,11 @@ public class Quest : ScriptableObject
         {
             questID = questName + Guid.NewGuid().ToString();
         }
+    }
+
+    private void OnEnable()
+    {
+        isComplete = false;
     }
 }
 public enum EObjectiveType

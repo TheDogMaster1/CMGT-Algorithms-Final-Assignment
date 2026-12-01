@@ -13,24 +13,31 @@ public class MoneyPresenter : MonoBehaviour
         money.value += enemyDieEvent.enemy.Money;
     }
 
-    private void UpdateText()
+    private void OnQuestComplete(Quest quest)
+    {
+        money.value += quest.reward.money;
+    }
+
+    private void UpdateText(int valuechange)
     {
         moneyText.text = "€" + money.value.ToString();
     }
 
     private void Start()
     {
-        UpdateText();
+        UpdateText(0);
     }
 
     private void OnEnable()
     {
         EventBus<EnemyDieEvent>.OnEventPublished += OnEnemyDied;
+        QuestObject.onQuestComplete += OnQuestComplete;
         money.onValueChange += UpdateText;
     }
     private void OnDisable()
     {
         EventBus<EnemyDieEvent>.OnEventPublished -= OnEnemyDied;
+        QuestObject.onQuestComplete -= OnQuestComplete;
         money.onValueChange -= UpdateText;
     }
 }

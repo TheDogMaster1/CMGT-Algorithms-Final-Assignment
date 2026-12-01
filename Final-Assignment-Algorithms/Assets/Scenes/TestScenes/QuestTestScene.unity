@@ -661,6 +661,18 @@ PrefabInstance:
       propertyPath: xpBar
       value: 
       objectReference: {fileID: 1006313946}
+    - target: {fileID: 2218402464671871179, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: 'levelXpRequirements.Array.data[0]'
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2218402464671871179, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: 'levelXpRequirements.Array.data[1]'
+      value: 40
+      objectReference: {fileID: 0}
+    - target: {fileID: 2218402464671871179, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: 'levelXpRequirements.Array.data[2]'
+      value: 100
+      objectReference: {fileID: 0}
     - target: {fileID: 4778179770061875216, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
       propertyPath: m_Name
       value: Player
@@ -796,6 +808,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   quests:
   - {fileID: 11400000, guid: 74f453a6b51a5d44b906fea8b6972672, type: 2}
+  - {fileID: 11400000, guid: b49becbc84283264d845b151e25c8514, type: 2}
   questMenu: {fileID: 591449386}
   questsParent: {fileID: 1509798389}
   questUIPrefab: {fileID: 5129813756084340458, guid: dc91f325aa7c9b44a9250dcc029e5252, type: 3}
@@ -1272,6 +1285,7 @@ MonoBehaviour:
   currentQuest:
     quest: {fileID: 0}
     objectives: []
+  money: {fileID: 11400000, guid: 0746d4664518e354ca0a2634d83a9010, type: 2}
 --- !u!4 &1592037689
 Transform:
   m_ObjectHideFlags: 0
@@ -1345,7 +1359,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: New Text
+  m_text: No quest selected.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
