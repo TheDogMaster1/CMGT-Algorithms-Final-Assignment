@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52e09a985d06b48448c6bde168a2a3bb, type: 3}
+  m_Name: HPPotion
+  m_EditorClassIdentifier: 
+  id: hp_potion
+  itemName: HP Potion
+  attack: 0
+  defense: 0
+  itemIcon: {fileID: -1881938883, guid: 593d9f17fa4114010bab674570216743, type: 3}
+  itemModel: {fileID: 8361572459377652993, guid: 793e8ba70640c4ab8a0be7eca4c2054b, type: 3}
+  properties:
+  - propertyName: HP
+    value: 100

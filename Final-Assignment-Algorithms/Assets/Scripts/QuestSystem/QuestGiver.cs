@@ -17,11 +17,9 @@ public class QuestGiver : MonoBehaviour
     [SerializeField]
     private GameObject questUIPrefab;
 
-    private bool insideRadius = false;
-
-    public void OnInteract(InputAction.CallbackContext context)
+    public void OnInteract()
     {
-        if (questMenu.activeSelf || !insideRadius || !context.started) return;
+        if (questMenu.activeSelf) return;
         Debug.Log("Did stuff");
         questMenu.SetActive(true);
         foreach (var quest in quests)
@@ -40,13 +38,28 @@ public class QuestGiver : MonoBehaviour
         }
     }
 
+
+
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        insideRadius = true;
+        //insideRadius = true;
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerController.onInteract += OnInteract;
+        }
     }
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        insideRadius = false;
+        //insideRadius = false;
+        if (collision.gameObject.CompareTag("Player"))
+        {
+            PlayerController.onInteract -= OnInteract;
+        }
+    }
+
+    private void OnDisable()
+    {
+        PlayerController.onInteract -= OnInteract;
     }
 }

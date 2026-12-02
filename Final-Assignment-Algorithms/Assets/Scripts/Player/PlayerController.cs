@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
@@ -7,6 +8,8 @@ public class PlayerController : MonoBehaviour
     private PlayerData playerData;
 
     public event Action<PlayerData, Enemy> onPlayerHit;
+
+    public static Action onInteract;
 
     private void GetHit(PlayerHitEvent playerHitEvent)
     {
@@ -18,6 +21,12 @@ public class PlayerController : MonoBehaviour
             Invoke("StopInvulnerability", playerData.invulnerabilityTime);
         }
         onPlayerHit?.Invoke(playerData, playerHitEvent.enemy);
+    }
+
+    public void Interact(InputAction.CallbackContext context)
+    {
+        if (!context.started) return;
+        onInteract?.Invoke();
     }
 
     private void StopInvulnerability()

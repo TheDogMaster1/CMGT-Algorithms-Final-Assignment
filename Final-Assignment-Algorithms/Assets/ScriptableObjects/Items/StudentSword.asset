@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52e09a985d06b48448c6bde168a2a3bb, type: 3}
+  m_Name: StudentSword
+  m_EditorClassIdentifier: 
+  id: student_sword
+  itemName: Student Sword
+  attack: 10
+  defense: 0
+  itemIcon: {fileID: 1535128100, guid: 593d9f17fa4114010bab674570216743, type: 3}
+  itemModel: {fileID: 1060706483339841207, guid: 66a8cd730eaaa4d2190f4a07140fef86, type: 3}
+  properties:
+  - propertyName: Damage
+    value: 10
+  - propertyName: Weight
+    value: 5
