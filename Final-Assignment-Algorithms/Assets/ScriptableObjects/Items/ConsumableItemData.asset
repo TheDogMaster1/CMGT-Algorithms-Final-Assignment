@@ -9,14 +9,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 52e09a985d06b48448c6bde168a2a3bb, type: 3}
-  m_Name: TestItem
+  m_Script: {fileID: 11500000, guid: 8f32d5b3863f97444a585bd98934c219, type: 3}
+  m_Name: ConsumableItemData
   m_EditorClassIdentifier: 
   id: 0
-  itemName: TestItem
-  attack: 0
-  defense: 0
+  itemName: testitem
   stackable: 0
   StackSize: 1
-  itemIcon: {fileID: -391952974, guid: de67c7a7ff0b22e4b906100e3a97aaed, type: 3}
+  itemIcon: {fileID: -1655378564, guid: e543b724980ed97409a982c239873ea7, type: 3}
   itemModel: {fileID: 0}
+  healing: 0

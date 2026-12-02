@@ -9,14 +9,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 52e09a985d06b48448c6bde168a2a3bb, type: 3}
-  m_Name: Item
+  m_Script: {fileID: 11500000, guid: c45cd4fd9aa1d74469d73e41aa1592a9, type: 3}
+  m_Name: EquipmentItemData
   m_EditorClassIdentifier: 
-  id: 0
-  itemName: 
-  attack: 0
-  defense: 0
+  id: 
+  itemName: testequipment
   stackable: 0
   StackSize: 1
   itemIcon: {fileID: 0}
   itemModel: {fileID: 0}
+  attack: 0
+  defense: 0

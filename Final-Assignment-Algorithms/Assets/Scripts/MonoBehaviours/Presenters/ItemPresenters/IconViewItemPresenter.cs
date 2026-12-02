@@ -31,8 +31,8 @@ namespace CMGTSA.Inventory
         {
             //todo: display the item info by modifying ItemInfoDisplayer.itemInfo
             ItemInfoDisplayer.itemInfo = "Name: " + currentItem.ItemName;
-            if (currentItem.Attack > 0) ItemInfoDisplayer.itemInfo += "\nAttack: " + currentItem.Attack;
-            if (currentItem.Defense > 0) ItemInfoDisplayer.itemInfo += "\nDefense: " + currentItem.Defense;
+            //if (currentItem.Attack > 0) ItemInfoDisplayer.itemInfo += "\nAttack: " + currentItem.Attack;
+            //if (currentItem.Defense > 0) ItemInfoDisplayer.itemInfo += "\nDefense: " + currentItem.Defense;
         }
 
         public void ClearItemInfo()

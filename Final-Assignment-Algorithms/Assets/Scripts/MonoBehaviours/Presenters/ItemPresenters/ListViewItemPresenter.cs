@@ -18,14 +18,14 @@ namespace CMGTSA.Inventory
         {
             icon.sprite = item.itemIcon;
             nameText.text = item.ItemName;
-            if (item.Attack != 0)
-                attackText.text = item.Attack.ToString();
-            else
-                attackText.text = "";
-            if (item.Defense != 0)
-                defenseText.text = item.Defense.ToString();
-            else
-                defenseText.text = "";
+            //if (item.Attack != 0)
+            //    attackText.text = item.Attack.ToString();
+            //else
+            //    attackText.text = "";
+            //if (item.Defense != 0)
+            //    defenseText.text = item.Defense.ToString();
+            //else
+            //    defenseText.text = "";
             numberPresenter.Number++;
             if (item.Stackable && numberPresenter.Number > 1 && numberPresenter.gameObject.activeSelf == false)
             {
