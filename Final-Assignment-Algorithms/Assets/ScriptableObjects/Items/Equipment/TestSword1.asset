@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 69f435f7c9daddd4da7e3ea2d0dd1f5b, type: 3}
+  m_Name: TestSword1
+  m_EditorClassIdentifier: 
+  id: Testsword130f09345-0120-4752-8132-b7540e497398
+  itemName: Testsword1
+  stackable: 0
+  StackSize: 1
+  itemIcon: {fileID: 1507481837, guid: 83bf93558b0ec514a95bd6edcd67f7ac, type: 3}
+  itemModel: {fileID: 0}
+  attack: 200
