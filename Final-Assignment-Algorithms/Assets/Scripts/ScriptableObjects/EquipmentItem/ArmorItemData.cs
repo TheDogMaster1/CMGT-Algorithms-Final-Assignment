@@ -2,32 +2,26 @@ using System;
 using UnityEngine;
 namespace CMGTSA.Inventory
 {
-    [CreateAssetMenu(fileName = "EquipmentItemData", menuName = "ItemData/EquipmentItemData")]
-    public class EquipmentItemData : ItemData
+    [CreateAssetMenu(fileName = "ArmorItemData", menuName = "ItemData/ArmorItemData")]
+    public class ArmorItemData : EquipmentItemData
     {
         [Header("Equipment item property")]
-        public int attack;
-
         public int defense;
 
         public override Item CreateItem()
         {
-            return new EquipmentItem(this);
+            return new ArmorItem(this);
         }
     }
 
     [Serializable]
-    public class EquipmentItem : Item
+    public class ArmorItem : EquipmentItem
     {
-        [SerializeField]
-        private int attack;
-        public int Attack => attack;
-
         [SerializeField]
         private int defense;
         public int Defense => defense;
 
-        public EquipmentItem(EquipmentItemData itemData)
+        public ArmorItem(ArmorItemData itemData)
         {
             id = itemData.id;
             itemName = itemData.itemName;
@@ -37,7 +31,6 @@ namespace CMGTSA.Inventory
             itemIcon = itemData.itemIcon;
             itemModel = itemData.itemModel;
 
-            attack = itemData.attack;
             defense = itemData.defense;
         }
     }

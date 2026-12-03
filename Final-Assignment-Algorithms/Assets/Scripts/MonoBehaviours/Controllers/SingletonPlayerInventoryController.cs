@@ -1,14 +1,14 @@
-using UnityEngine;
 using CMGTSA.Inventory;
+using UnityEngine;
 
 /// <summary>
 /// A singleton player inventory controller, it ensures that player's inventory
 /// is shared in different scenes.
 /// </summary>
-[RequireComponent(typeof(Inventory))]
 public class SingletonPlayerInventoryController : MonoBehaviour
 {
-    public Inventory inventory { get; private set; }
+    public Inventory consumableInventory { get; private set; }
+    public Inventory equipmentInventory { get; private set; }
     public static SingletonPlayerInventoryController Instance { get; private set; }
 
     private void Awake()
@@ -26,21 +26,36 @@ public class SingletonPlayerInventoryController : MonoBehaviour
 
     private void OnEnable()
     {
-        if(inventory == null)
+        if (consumableInventory == null)
         {
-            inventory = GetComponent<Inventory>();
+            consumableInventory = transform.GetChild(0).GetComponent<Inventory>();
+            Debug.Log($"Got component from: {transform.GetChild(0).name}");
+            Debug.Log($"consumable inventory is {consumableInventory.ToString()}");
         }
-        if(inventory != null)
+        if (equipmentInventory == null)
         {
-            ItemContainer.onGetItem += inventory.AddItem;
+            equipmentInventory = transform.GetChild(1).GetComponent<Inventory>();
+            Debug.Log($"Got component from: {transform.GetChild(1).name}");
+        }
+        if (consumableInventory != null)
+        {
+            ItemContainer.onGetConsumableItem += consumableInventory.AddItem;
+        }
+        if (equipmentInventory != null)
+        {
+            ItemContainer.onGetEquipmentItem += equipmentInventory.AddItem;
         }
     }
 
     private void OnDisable()
     {
-        if (inventory != null)
+        if (consumableInventory != null)
         {
-            ItemContainer.onGetItem -= inventory.AddItem;
+            ItemContainer.onGetConsumableItem -= consumableInventory.AddItem;
+        }
+        if (equipmentInventory != null)
+        {
+            ItemContainer.onGetEquipmentItem -= equipmentInventory.AddItem;
         }
     }
 }

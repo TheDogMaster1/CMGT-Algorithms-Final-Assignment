@@ -1,7 +1,5 @@
-using UnityEngine;
 using CMGTSA.Inventory;
-using System;
-using UnityEngine.InputSystem;
+using UnityEngine;
 
 /// <summary>
 /// Controls the chests in 2D scene, give an item when opened if the chest has
@@ -15,7 +13,7 @@ public class Chest : MonoBehaviour
     private bool readyToOpen = false;
     private bool opened = false;
     public GameObject openedVisual;
-   
+
 
     public SpriteRenderer itemSprite;
     public Animator getItemAnimator;
@@ -28,12 +26,12 @@ public class Chest : MonoBehaviour
 
     private void OnEnable()
     {
-        //PlayerControl.onInteract += Open;
+        PlayerController.onInteract += Open;
     }
 
     private void OnDisable()
     {
-        //PlayerControl.onInteract -= Open;
+        PlayerController.onInteract -= Open;
     }
 
     public void Open()
@@ -45,7 +43,7 @@ public class Chest : MonoBehaviour
 
             openedVisual.SetActive(true);
             ItemContainer itemContainer = GetComponent<ItemContainer>();
-            if(itemContainer != null)
+            if (itemContainer != null)
             {
                 Item item = itemContainer.GiveItem();
                 getItemDialoguePresenter.PresentDialogue("You've found " + item.ItemName + "!");

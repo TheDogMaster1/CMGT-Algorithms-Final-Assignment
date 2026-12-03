@@ -3,17 +3,10 @@ using UnityEngine;
 
 public class PlayerLevelController : MonoBehaviour
 {
-    public event Action<int> onLevelUp;
+    public static Action<int> onLevelUp;
 
     public delegate void OnXpChange(int currentXp, int maxXp);
     public static event OnXpChange onXpChange;
-
-    [Header("PlayerDamageStats")]
-    [SerializeField]
-    private DamageData initialDamageData;
-    private DamageData damageData;
-    [SerializeField]
-    private int damageincrease;
 
     [Header("LevelStats")]
     [SerializeField]
@@ -27,7 +20,6 @@ public class PlayerLevelController : MonoBehaviour
 
     private void Start()
     {
-        damageData = initialDamageData;
         onXpChange?.Invoke(0, 1);
     }
 
@@ -53,7 +45,6 @@ public class PlayerLevelController : MonoBehaviour
             while (currentXp >= levelXpRequirements[currentLevel - 1])
             {
                 currentXp -= levelXpRequirements[currentLevel - 1];
-                damageData.damage += damageincrease;
 
                 currentLevel++;
 
@@ -76,11 +67,6 @@ public class PlayerLevelController : MonoBehaviour
             }
             else onXpChange?.Invoke(1, 1);
         }
-    }
-
-    public DamageData GetDamageData()
-    {
-        return damageData;
     }
 
     private void OnEnable()

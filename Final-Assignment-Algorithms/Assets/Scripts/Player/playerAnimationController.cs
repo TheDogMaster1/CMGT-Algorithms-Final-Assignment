@@ -26,8 +26,18 @@ public class PlayerAnimationController : MonoBehaviour
         }
     }
 
-    public void Attack(InputAction.CallbackContext context)
+    public void Attack()
     {
-        if(context.started) animator.SetTrigger("Attack");
+        animator.SetTrigger("Attack");
+    }
+
+    private void OnEnable()
+    {
+        PlayerController.onAttack += Attack;
+    }
+
+    private void OnDisable()
+    {
+        PlayerController.onAttack -= Attack;
     }
 }

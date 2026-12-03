@@ -31,10 +31,19 @@ namespace CMGTSA.Inventory
         {
             //todo: display the item info by modifying ItemInfoDisplayer.itemInfo
             ItemInfoDisplayer.itemInfo = "Name: " + currentItem.ItemName;
-            //if (currentItem.Attack > 0) ItemInfoDisplayer.itemInfo += "\nAttack: " + currentItem.Attack;
-            //if (currentItem.Defense > 0) ItemInfoDisplayer.itemInfo += "\nDefense: " + currentItem.Defense;
+            switch (currentItem)
+            {
+                case ConsumableItem consumableItem:
+                    if (consumableItem.Healing > 0) ItemInfoDisplayer.itemInfo += $"\nHealing: {consumableItem.Healing}";
+                    break;
+                case SwordItem SwordItem:
+                    if (SwordItem.Attack > 0) ItemInfoDisplayer.itemInfo += "\nAttack: " + SwordItem.Attack;
+                    break;
+                case ArmorItem armorItem:
+                    if (armorItem.Defense > 0) ItemInfoDisplayer.itemInfo += "\nDefense: " + armorItem.Defense;
+                    break;
+            }
         }
-
         public void ClearItemInfo()
         {
             ItemInfoDisplayer.itemInfo = "";

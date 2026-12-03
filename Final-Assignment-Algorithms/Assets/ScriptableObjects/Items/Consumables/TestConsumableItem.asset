@@ -9,14 +9,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c45cd4fd9aa1d74469d73e41aa1592a9, type: 3}
-  m_Name: EquipmentItemData
+  m_Script: {fileID: 11500000, guid: 8f32d5b3863f97444a585bd98934c219, type: 3}
+  m_Name: TestConsumableItem
   m_EditorClassIdentifier: 
-  id: 
-  itemName: testequipment
+  id: super duper healing1438cc9c-642c-4ef6-b57c-aa96fd495c7b
+  itemName: super duper healing
   stackable: 0
   StackSize: 1
-  itemIcon: {fileID: 0}
+  itemIcon: {fileID: 816415488, guid: ba00d2cc9cfe3aa4dbabe584112b29a8, type: 3}
   itemModel: {fileID: 0}
-  attack: 0
-  defense: 0
+  healing: 200

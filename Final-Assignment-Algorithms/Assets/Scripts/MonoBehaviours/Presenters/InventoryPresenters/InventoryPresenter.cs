@@ -1,6 +1,7 @@
 using UnityEngine;
 
-namespace CMGTSA.Inventory {
+namespace CMGTSA.Inventory
+{
     /// <summary>
     /// This class presents inventory items to GUI, it can change item's sorting
     /// order by using different sorting strategies of the inventory class.

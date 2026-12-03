@@ -20,7 +20,7 @@ public class PlayerMoveController : PlayerObserver
 
     private void FixedUpdate()
     {
-        if(!inKnockBack) rb.linearVelocity = moveVector * movementSpeed;
+        if (!inKnockBack) rb.linearVelocity = moveVector * movementSpeed;
     }
 
     public void Move(InputAction.CallbackContext context)
@@ -30,9 +30,10 @@ public class PlayerMoveController : PlayerObserver
 
     protected override void OnPlayerHit(PlayerData playerData, Enemy enemy)
     {
+        if (enemy == null) return;
         inKnockBack = true;
         Vector2 kbVector = (transform.position - enemy.EnemyPos.position).normalized;
-        kbVector.x = Mathf.Round(kbVector.x); 
+        kbVector.x = Mathf.Round(kbVector.x);
         kbVector.y = Mathf.Round(kbVector.y);
         rb.AddForce(kbVector.normalized * kbForce, ForceMode2D.Impulse);
         Invoke("RegainControl", 0.07f);

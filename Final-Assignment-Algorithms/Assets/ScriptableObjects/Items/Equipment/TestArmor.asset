@@ -9,13 +9,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8f32d5b3863f97444a585bd98934c219, type: 3}
-  m_Name: ConsumableItemData
+  m_Script: {fileID: 11500000, guid: b0e4ec7ce582adf48b4266e96cbc40f7, type: 3}
+  m_Name: TestArmor
   m_EditorClassIdentifier: 
-  id: 0
-  itemName: testitem
+  id: testArmorfbda5fe7-3f41-4493-9155-f632aa27d6c0
+  itemName: testArmor
   stackable: 0
   StackSize: 1
-  itemIcon: {fileID: -1655378564, guid: e543b724980ed97409a982c239873ea7, type: 3}
+  itemIcon: {fileID: -294167349, guid: 83bf93558b0ec514a95bd6edcd67f7ac, type: 3}
   itemModel: {fileID: 0}
-  healing: 0
+  defense: 10

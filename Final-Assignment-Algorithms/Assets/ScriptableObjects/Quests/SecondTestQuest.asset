@@ -24,3 +24,4 @@ MonoBehaviour:
   reward:
     money: 0
     xp: 0
+  isComplete: 1

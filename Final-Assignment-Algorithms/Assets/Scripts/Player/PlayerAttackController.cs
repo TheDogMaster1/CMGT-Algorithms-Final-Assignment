@@ -5,11 +5,11 @@ public class PlayerAttackController : MonoBehaviour
 {
     [SerializeField]
     private BoxCollider2D attackHitBox;
-    private PlayerLevelController playerLevelController;
+    private PlayerController playerController;
 
     private void Start()
     {
-        playerLevelController = GetComponentInParent<PlayerLevelController>();
+        playerController = GetComponentInParent<PlayerController>();
     }
 
     public void OnMove(InputAction.CallbackContext context)
@@ -39,7 +39,7 @@ public class PlayerAttackController : MonoBehaviour
             EnemyController enemyController = collision.GetComponentInParent<EnemyController>();
             if (enemyController != null)
             {
-                enemyController.GetHit(playerLevelController.GetDamageData(), transform.parent.transform);
+                enemyController.GetHit(playerController.GetDamage(), transform.parent.transform);
             }
             else
             {

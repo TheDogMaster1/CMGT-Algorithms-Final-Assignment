@@ -23,6 +23,14 @@ namespace CMGTSA.Inventory
         public Sprite itemIcon;
         public GameObject itemModel;
 
+        private void OnValidate()
+        {
+            if (string.IsNullOrEmpty(id))
+            {
+                id = itemName + Guid.NewGuid().ToString();
+            }
+        }
+
         public abstract Item CreateItem();
     }
 

@@ -1,5 +1,5 @@
-using UnityEngine;
 using System;
+using UnityEngine;
 
 namespace CMGTSA.Inventory
 {
@@ -10,14 +10,24 @@ namespace CMGTSA.Inventory
     /// </summary>
     public class ItemContainer : MonoBehaviour
     {
-        public static Action<Item> onGetItem;
+        public static Action<Item> onGetConsumableItem;
+        public static Action<Item> onGetEquipmentItem;
         [SerializeField]
         private ItemData itemData;
+        [SerializeField]
+        private InventoryType itemType;
 
         public Item GiveItem()
         {
             Item item = itemData.CreateItem();
-            onGetItem?.Invoke(item);
+            if (itemType == InventoryType.consumable)
+            {
+                onGetConsumableItem?.Invoke(item);
+            }
+            else
+            {
+                onGetEquipmentItem?.Invoke(item);
+            }
             return item;
         }
     }

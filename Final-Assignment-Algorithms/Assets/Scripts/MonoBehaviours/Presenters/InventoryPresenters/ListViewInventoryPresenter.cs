@@ -27,7 +27,7 @@ namespace CMGTSA.Inventory
         {
             // If the inventory belongs to the player, get it from the player inventory controller singleton.
             if (belongsToPlayer)
-                inventory = SingletonPlayerInventoryController.Instance.inventory;
+                inventory = SingletonPlayerInventoryController.Instance.consumableInventory;
             PresentInventory();
         }
 

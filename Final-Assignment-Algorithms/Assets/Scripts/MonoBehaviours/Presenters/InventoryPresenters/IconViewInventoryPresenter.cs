@@ -11,6 +11,8 @@ namespace CMGTSA.Inventory
         // Indicates whether this inventory belongs to the player
         [SerializeField]
         private bool belongsToPlayer = true;
+        [SerializeField]
+        private InventoryType inventoryType;
 
         // Prefab used to display each item in the inventory list.
         [SerializeField]
@@ -26,9 +28,11 @@ namespace CMGTSA.Inventory
         private void OnEnable()
         {
             // If the inventory belongs to the player, get it from the player inventory controller singleton.
-            if (belongsToPlayer)
-                inventory = SingletonPlayerInventoryController.Instance.inventory;
-            PresentInventory();
+            if (belongsToPlayer && inventoryType == InventoryType.consumable)
+                inventory = SingletonPlayerInventoryController.Instance.consumableInventory;
+            else if (belongsToPlayer && inventoryType == InventoryType.equipment)
+                inventory = SingletonPlayerInventoryController.Instance.equipmentInventory;
+            //PresentInventory();
         }
 
         // Populates the inventory list UI with sorted items.

@@ -21,9 +21,9 @@ public class EnemyController : MonoBehaviour
         onEnemyCreated?.Invoke(enemy);
     }
 
-    public void GetHit(DamageData damageData, Transform playerTransform)
+    public void GetHit(int damage, Transform playerTransform)
     {
-        enemy.currentHP -= damageData.damage;
+        enemy.currentHP -= damage;
         if (enemy.currentHP < 0)
         {
             enemy.currentHP = 0;

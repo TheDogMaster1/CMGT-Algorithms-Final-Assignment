@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f32d5b3863f97444a585bd98934c219, type: 3}
+  m_Name: TestConsumable2
+  m_EditorClassIdentifier: 
+  id: woah third consumabled3998a8e-b303-4286-aaf9-d084bd727dc4
+  itemName: woah third consumable
+  stackable: 1
+  StackSize: 20
+  itemIcon: {fileID: -630537943, guid: ba00d2cc9cfe3aa4dbabe584112b29a8, type: 3}
+  itemModel: {fileID: 0}
+  healing: 150

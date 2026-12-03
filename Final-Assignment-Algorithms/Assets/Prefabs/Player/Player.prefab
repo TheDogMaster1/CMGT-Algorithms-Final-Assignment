@@ -270,6 +270,26 @@ MonoBehaviour:
     currentHp: 10
     invulnerabilityTime: 1
     invulnerable: 0
+  initalSword: {fileID: 11400000, guid: 631a610c5937d16499f24c78e9493f6f, type: 2}
+  initalArmor: {fileID: 11400000, guid: 0eeb161730a94ea439b4500f1cf641ad, type: 2}
+  sword:
+    id: 
+    itemName: 
+    stackable: 0
+    stackSize: 0
+    itemIcon: {fileID: 0}
+    itemModel: {fileID: 0}
+    attack: 0
+  armor:
+    id: 
+    itemName: 
+    stackable: 0
+    stackSize: 0
+    itemIcon: {fileID: 0}
+    itemModel: {fileID: 0}
+    defense: 0
+  initialDamageData:
+    damage: 1
 --- !u!114 &2218402464671871179
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -282,9 +302,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 67c7fe9d0cee4fc4799c33f3554f5bbd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  initialDamageData:
-    damage: 1
-  damageincrease: 1
   levelXpRequirements: 010000000200000003000000
   currentXp: 0
 --- !u!114 &475449430937757483
@@ -418,8 +435,8 @@ MonoBehaviour:
     m_ActionName: 'Player/Look[/Mouse/delta]'
   - m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 8737928703978538271}
-        m_TargetAssemblyTypeName: playerAnimationController, Assembly-CSharp
+      - m_Target: {fileID: 2625884614297415964}
+        m_TargetAssemblyTypeName: PlayerController, Assembly-CSharp
         m_MethodName: Attack
         m_Mode: 0
         m_Arguments:
