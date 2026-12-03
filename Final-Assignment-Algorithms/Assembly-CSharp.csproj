@@ -94,6 +94,7 @@
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ModelViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerAttackController.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\BFSPathFindingAlgorithm.cs" />
+    <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\PlayerEquipmentPresenter.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\Quest.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestGiver.cs" />
     <Compile Include="Assets\Scripts\GameSystems\MoneyPresenter.cs" />

@@ -26,6 +26,7 @@ public class PlayerController : MonoBehaviour
 
     public static Action onInteract;
     public static Action onAttack;
+    public static Action<SwordItem, ArmorItem> sendEquipment;
 
     private void Start()
     {
@@ -76,6 +77,11 @@ public class PlayerController : MonoBehaviour
         return damageData.damage + sword.Attack;
     }
 
+    public void GetEquipment()
+    {
+        sendEquipment?.Invoke(sword, armor);
+    }
+
     private void StopInvulnerability()
     {
         playerData.invulnerable = false;
@@ -85,11 +91,13 @@ public class PlayerController : MonoBehaviour
     {
         EventBus<PlayerHitEvent>.OnEventPublished += GetHit;
         PlayerLevelController.onLevelUp += OnLevelUp;
+        PlayerEquipmentPresenter.getEquipment += GetEquipment;
     }
 
     private void OnDisable()
     {
         EventBus<PlayerHitEvent>.OnEventPublished -= GetHit;
         PlayerLevelController.onLevelUp -= OnLevelUp;
+        PlayerEquipmentPresenter.getEquipment -= GetEquipment;
     }
 }

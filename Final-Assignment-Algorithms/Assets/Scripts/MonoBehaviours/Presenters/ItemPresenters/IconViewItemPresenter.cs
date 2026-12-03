@@ -34,7 +34,7 @@ namespace CMGTSA.Inventory
             switch (currentItem)
             {
                 case ConsumableItem consumableItem:
-                    if (consumableItem.Healing > 0) ItemInfoDisplayer.itemInfo += $"\nHealing: {consumableItem.Healing}";
+                    if (consumableItem.Healing > 0) ItemInfoDisplayer.itemInfo += "\nHealing: " + consumableItem.Healing;
                     break;
                 case SwordItem SwordItem:
                     if (SwordItem.Attack > 0) ItemInfoDisplayer.itemInfo += "\nAttack: " + SwordItem.Attack;
