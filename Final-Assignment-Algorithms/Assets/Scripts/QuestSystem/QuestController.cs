@@ -76,6 +76,7 @@ public class QuestController : MonoBehaviour
         return true;
     }
 
+#if UNITY_EDITOR
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.Alpha0))
@@ -89,4 +90,5 @@ public class QuestController : MonoBehaviour
             }
         }
     }
+#endif
 }
