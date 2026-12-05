@@ -15,7 +15,7 @@ MonoBehaviour:
   id: woah third consumabled3998a8e-b303-4286-aaf9-d084bd727dc4
   itemName: woah third consumable
   stackable: 1
-  StackSize: 20
+  StackSize: 99
   itemIcon: {fileID: -630537943, guid: ba00d2cc9cfe3aa4dbabe584112b29a8, type: 3}
   itemModel: {fileID: 0}
   healing: 150

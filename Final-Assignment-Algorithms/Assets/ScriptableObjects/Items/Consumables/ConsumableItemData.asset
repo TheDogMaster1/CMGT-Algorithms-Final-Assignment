@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   id: testitem4fa52ca7-7eaa-4639-8291-02ffbb04a42f
   itemName: testitem
-  stackable: 0
-  StackSize: 1
+  stackable: 1
+  StackSize: 99
   itemIcon: {fileID: 1365651315, guid: ba00d2cc9cfe3aa4dbabe584112b29a8, type: 3}
   itemModel: {fileID: 0}
   healing: 0

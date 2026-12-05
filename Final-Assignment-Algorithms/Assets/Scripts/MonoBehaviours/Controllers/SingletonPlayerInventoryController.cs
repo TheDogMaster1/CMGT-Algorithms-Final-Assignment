@@ -29,21 +29,20 @@ public class SingletonPlayerInventoryController : MonoBehaviour
         if (consumableInventory == null)
         {
             consumableInventory = transform.GetChild(0).GetComponent<Inventory>();
-            Debug.Log($"Got component from: {transform.GetChild(0).name}");
-            Debug.Log($"consumable inventory is {consumableInventory.ToString()}");
         }
         if (equipmentInventory == null)
         {
             equipmentInventory = transform.GetChild(1).GetComponent<Inventory>();
-            Debug.Log($"Got component from: {transform.GetChild(1).name}");
         }
         if (consumableInventory != null)
         {
             ItemContainer.onGetConsumableItem += consumableInventory.AddItem;
+            ItemObject.onGetConsumableItem += consumableInventory.AddItem;
         }
         if (equipmentInventory != null)
         {
             ItemContainer.onGetEquipmentItem += equipmentInventory.AddItem;
+            ItemObject.onGetEquipmentItem += equipmentInventory.AddItem;
         }
     }
 
@@ -52,10 +51,12 @@ public class SingletonPlayerInventoryController : MonoBehaviour
         if (consumableInventory != null)
         {
             ItemContainer.onGetConsumableItem -= consumableInventory.AddItem;
+            ItemObject.onGetConsumableItem -= consumableInventory.AddItem;
         }
         if (equipmentInventory != null)
         {
             ItemContainer.onGetEquipmentItem -= equipmentInventory.AddItem;
+            ItemObject.onGetEquipmentItem -= equipmentInventory.AddItem;
         }
     }
 }

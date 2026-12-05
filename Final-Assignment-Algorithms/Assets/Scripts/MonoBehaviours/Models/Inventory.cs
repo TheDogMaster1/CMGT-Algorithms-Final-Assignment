@@ -59,6 +59,11 @@ namespace CMGTSA.Inventory
             items.Remove(item);
         }
 
+        public List<Item> GetItems()
+        {
+            return items;
+        }
+
         #region "Strategy Pattern Implementation"
         // Loads sorting strategy components from child objects.
         private void LoadItemSortingStrategies()

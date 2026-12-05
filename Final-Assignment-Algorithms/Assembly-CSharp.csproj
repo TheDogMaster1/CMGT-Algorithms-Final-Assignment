@@ -109,6 +109,7 @@
     <Compile Include="Assets\Scripts\Player\Presenters\XPBarPresenter.cs" />
     <Compile Include="Assets\Scripts\Player\Observer\PlayerObserver.cs" />
     <Compile Include="Assets\Scripts\Player\AttackAnimationBehaviour.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemyItemDropper.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\HighestAttackSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\Inventory.cs" />
     <Compile Include="Assets\Scripts\Player\MouseClickController.cs" />
@@ -131,6 +132,7 @@
     <Compile Include="Assets\Scripts\QuestSystem\Presenters\AbstractQuestPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\ItemSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonAddAssets.cs" />
+    <Compile Include="Assets\Scripts\Inventory\Items\ItemObject.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\AbstractEnemyMovingStrategy.cs" />
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyObserver.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ItemPresenter.cs" />

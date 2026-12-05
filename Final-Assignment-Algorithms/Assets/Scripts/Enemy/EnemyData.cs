@@ -9,11 +9,13 @@ public class EnemyData : ScriptableObject
     public float speed;
     public int xp;
     public int money;
+    public int minItemDropAmount;
+    public int maxItemDropAmount;
     public DamageData damageData;
 
     public Enemy CreateEnemy(Transform pTransform)
     {
-        return new Enemy(ID, maxHP, speed, xp, money, damageData, pTransform);
+        return new Enemy(ID, maxHP, speed, xp, money, minItemDropAmount, maxItemDropAmount, damageData, pTransform);
     }
 }
 
@@ -31,12 +33,16 @@ public class Enemy
     private int xp;
     public int Money => money;
     private int money;
+    public int MinItemDropAmount => minItemDropAmount;
+    private int minItemDropAmount;
+    public int MaxItemDropAmount => maxItemDropAmount;
+    private int maxItemDropAmount;
     public DamageData DamageData => damageData;
     private DamageData damageData;
 
     public Transform EnemyPos => enemyPos;
     private Transform enemyPos;
-    public Enemy(int pID, int pMaxHP, float pSpeed, int pXp, int pMoney, DamageData pDamageData, Transform pEnemyPos)
+    public Enemy(int pID, int pMaxHP, float pSpeed, int pXp, int pMoney, int pMinItemDropAmount, int pMaxItemDropAmount, DamageData pDamageData, Transform pEnemyPos)
     {
         iD = pID;
         maxHP = pMaxHP;
@@ -44,6 +50,8 @@ public class Enemy
         speed = pSpeed;
         xp = pXp;
         money = pMoney;
+        minItemDropAmount = pMinItemDropAmount;
+        maxItemDropAmount = pMaxItemDropAmount;
         damageData = pDamageData;
         enemyPos = pEnemyPos;
     }

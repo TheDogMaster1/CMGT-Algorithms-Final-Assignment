@@ -30,5 +30,10 @@ namespace CMGTSA.Inventory
             }
             return item;
         }
+
+        public Item ReturnItem()
+        {
+            return itemData.CreateItem();
+        }
     }
 }

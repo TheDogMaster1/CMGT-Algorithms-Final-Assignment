@@ -17,5 +17,7 @@ MonoBehaviour:
   speed: 2
   xp: 1
   money: 100
+  minItemDropAmount: 3
+  maxItemDropAmount: 4
   damageData:
     damage: 1
