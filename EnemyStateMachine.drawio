@@ -1,0 +1,31 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Pagina-1" id="_iRh4givc83_-RMsJdJh">
+    <mxGraphModel dx="1414" dy="752" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;glass=0;shadow=0;roundedPerimeter=1;arcSize=4;" value="" vertex="1">
+          <mxGeometry height="370" width="570" x="140" y="520" as="geometry" />
+        </mxCell>
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;SimpleEnemyFSM&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-10" edge="1" parent="1" source="JWnzmN4IZxlzmWnMSuBB-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="JWnzmN4IZxlzmWnMSuBB-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Idle" vertex="1">
+          <mxGeometry height="60" width="120" x="220" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-11" edge="1" parent="1" source="JWnzmN4IZxlzmWnMSuBB-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="JWnzmN4IZxlzmWnMSuBB-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="MoveTo" vertex="1">
+          <mxGeometry height="60" width="120" x="460" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="JWnzmN4IZxlzmWnMSuBB-7" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;" value="enemy moves to a random spot in an area from where it spawned" vertex="1">
+          <mxGeometry height="120" width="100" x="600" y="620" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
