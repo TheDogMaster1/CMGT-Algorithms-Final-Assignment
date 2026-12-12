@@ -5,15 +5,23 @@ public class FollowPlayerEnemyMoveStrategy : AbstractEnemyMovingStrategy
 {
     private Vector2 moveVector = Vector2.zero;
     private Transform playerPos = null;
+    private Vector3 staticTarget = Vector3.zero;
     private bool inKnockBack = false;
     [SerializeField]
     private float kbForce = 20;
 
     private void FixedUpdate()
     {
-        if (playerPos == null || inKnockBack) return;
+        if (inKnockBack) return;
         //transform.position = Vector3.MoveTowards(transform.position, playerPos.position, speed * Time.deltaTime);
-        moveVector = (playerPos.position - transform.position).normalized;
+        if (playerPos != null)
+        {
+            moveVector = (playerPos.position - transform.position).normalized;
+        }
+        else
+        {
+            moveVector = (staticTarget - transform.position).normalized;
+        }
         rb.linearVelocity = moveVector * enemy.Speed;
     }
 
@@ -35,11 +43,17 @@ public class FollowPlayerEnemyMoveStrategy : AbstractEnemyMovingStrategy
         yield return new WaitForSeconds(.5f);
         inKnockBack = false;
     }
-    protected override void PlayerFound(Transform pPlayerPos)
+
+    public override void MoveToStaticTarget(Vector3 target)
+    {
+        staticTarget = target;
+    }
+
+    public override void MoveToMovingTarget(Transform pPlayerPos)
     {
         playerPos = pPlayerPos;
     }
-    protected override void PlayerLost()
+    public override void PlayerLost()
     {
         Debug.Log("player lost");
         rb.linearVelocity = Vector2.zero;

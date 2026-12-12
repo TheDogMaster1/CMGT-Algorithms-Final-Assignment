@@ -17,15 +17,15 @@ public abstract class AbstractEnemyMovingStrategy : MonoBehaviour
     }
 
     protected abstract void OnEnemyHit(Enemy enemy, Transform playerTransform);
-
-    protected abstract void PlayerFound(Transform pPlayerPos);
-    protected abstract void PlayerLost();
+    public abstract void MoveToStaticTarget(Vector3 target);
+    public abstract void MoveToMovingTarget(Transform target);
+    public abstract void PlayerLost();
 
     private void OnEnable()
     {
         enemyController.onEnemyCreated += OnEnemyCreated;
         enemyController.onHit += OnEnemyHit;
-        enemyController.onPlayerFound += PlayerFound;
+        enemyController.onPlayerFound += MoveToMovingTarget;
         enemyController.onPlayerLost += PlayerLost;
     }
 
@@ -33,7 +33,7 @@ public abstract class AbstractEnemyMovingStrategy : MonoBehaviour
     {
         enemyController.onEnemyCreated -= OnEnemyCreated;
         enemyController.onHit -= OnEnemyHit;
-        enemyController.onPlayerFound -= PlayerFound;
+        enemyController.onPlayerFound -= MoveToMovingTarget;
         enemyController.onPlayerLost -= PlayerLost;
     }
 }

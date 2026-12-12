@@ -38,14 +38,18 @@ public class PathFindMovingStrategy : AbstractEnemyMovingStrategy
         }
     }
 
+    public override void MoveToStaticTarget(Vector3 target)
+    {
+        GoToDestination(target);
+    }
 
-    protected override void PlayerFound(Transform pPlayer)
+    public override void MoveToMovingTarget(Transform pPlayer)
     {
         playerFound = true;
         //GoToDestination(playerPos.position);
         StartCoroutine(UpdatePosition(pPlayer));
     }
-    protected override void PlayerLost()
+    public override void PlayerLost()
     {
         StopAllCoroutines();
         moveVector = Vector3.zero;

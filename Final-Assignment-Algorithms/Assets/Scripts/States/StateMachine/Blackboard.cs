@@ -15,7 +15,6 @@ namespace CMGTSA.FSM
         public float attackInterval = 0.5f;      // Time between attacks
         public float distanceThreshold = 0.2f;   // Distance tolerance for reaching a destination
 
-        #region "For dogs only"
         [SerializeField]
         private bool isDog = true;
 
@@ -98,6 +97,5 @@ namespace CMGTSA.FSM
             return waypoints[waypointIndex].position +
                 new Vector3(randomOffset.x, 0f, randomOffset.y);
         }
-        #endregion
     }
 }
