@@ -960,7 +960,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1001,6 +1001,18 @@ PrefabInstance:
     - target: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1834909213}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: waitingTime
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: distanceThreshold
+      value: 0.05
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5632267158065160206, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
@@ -1161,7 +1173,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1202,6 +1214,18 @@ PrefabInstance:
     - target: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1834909213}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: waitingTime
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: distanceThreshold
+      value: 0.05
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5632267158065160206, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
@@ -1427,6 +1451,11 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 4778179770061875216, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
   m_PrefabInstance: {fileID: 671654575}
   m_PrefabAsset: {fileID: 0}
+--- !u!4 &1834909213 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8146294308135599744, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+  m_PrefabInstance: {fileID: 671654575}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1993022391
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1441,7 +1470,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1482,6 +1511,18 @@ PrefabInstance:
     - target: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1834909213}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: waitingTime
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: distanceThreshold
+      value: 0.05
       objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 5632267158065160206, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
@@ -1645,6 +1686,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7163018695272239805, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      propertyPath: target
+      value: 
+      objectReference: {fileID: 1834909213}
     m_RemovedComponents:
     - {fileID: 5632267158065160206, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
     - {fileID: 1691856310129541409, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}

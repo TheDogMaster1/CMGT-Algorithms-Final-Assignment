@@ -21,6 +21,12 @@ namespace CMGTSA.FSM
             if (!followMovingTarget)
             {
                 movingStrategy.MoveToStaticTarget(blackboard.targetPosition);
+                switch (movingStrategy)
+                {
+                    case PathFindMovingStrategy pathfinder:
+                        blackboard.targetPosition = pathfinder.SetBlackBoardTarget(blackboard.targetPosition);
+                        break;
+                }
             }
             else
             {

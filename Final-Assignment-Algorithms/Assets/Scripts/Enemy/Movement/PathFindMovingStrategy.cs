@@ -54,8 +54,14 @@ public class PathFindMovingStrategy : AbstractEnemyMovingStrategy
         StopAllCoroutines();
         moveVector = Vector3.zero;
         onMove?.Invoke(moveVector);
+        rb.linearVelocity = Vector2.zero;
         playerFound = false;
         isMoving = false;
+    }
+
+    public Vector3 SetBlackBoardTarget(Vector3 target)
+    {
+        return GetClosestNodeToPosition(target);
     }
 
     protected override void OnEnemyHit(Enemy enemy, Transform playerTransform)
