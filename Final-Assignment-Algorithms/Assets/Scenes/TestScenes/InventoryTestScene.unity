@@ -180,6 +180,12 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      insertIndex: 5
+      addedObject: {fileID: 1117934098}
+    - targetCorrespondingSourceObject: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1117934091}
+    - targetCorrespondingSourceObject: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1117934090}
     - targetCorrespondingSourceObject: {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
@@ -722,6 +728,11 @@ Transform:
   - {fileID: 1164681574}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!4 &824674185 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8146294308135599744, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+  m_PrefabInstance: {fileID: 2117573294}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &886834658
 GameObject:
   m_ObjectHideFlags: 0
@@ -892,6 +903,45 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
+--- !u!114 &1117934091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1117934082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 05147e7652ac04066be378a98370a427, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  targetPosition: {x: 0, y: 0, z: 0}
+  stateOwnerTransform: {fileID: 1117934097}
+  attackInterval: 0.5
+  distanceThreshold: 0.2
+  target: {fileID: 824674185}
+  SpawnPoint: {x: 0, y: 0, z: 0}
+  waitingTime: 1
+  attackRange: 1
+  chaseRange: 5
+--- !u!4 &1117934097 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6433362523277998113, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
+  m_PrefabInstance: {fileID: 15281177}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1117934098
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1117934082}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 942522142e7ea414bb79cc28d2c1fd5f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  blackBoard: {fileID: 1117934091}
 --- !u!1 &1131725290
 GameObject:
   m_ObjectHideFlags: 0

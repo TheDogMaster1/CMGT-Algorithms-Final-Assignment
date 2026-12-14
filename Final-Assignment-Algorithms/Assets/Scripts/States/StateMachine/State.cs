@@ -43,6 +43,7 @@ namespace CMGTSA.FSM
             {
                 if (transitions[i].condition())
                 {
+                    Debug.Log("Changing state");
                     return transitions[i].nextState;
                 }
             }

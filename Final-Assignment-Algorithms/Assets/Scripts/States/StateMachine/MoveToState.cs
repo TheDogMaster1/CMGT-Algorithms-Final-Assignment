@@ -34,7 +34,6 @@ namespace CMGTSA.FSM
         {
             base.Enter();
             navMeshAgent.enabled = true;
-            navMeshAgent.speed = blackboard.moveSpeed;
         }
 
         // Called when the state is exited.

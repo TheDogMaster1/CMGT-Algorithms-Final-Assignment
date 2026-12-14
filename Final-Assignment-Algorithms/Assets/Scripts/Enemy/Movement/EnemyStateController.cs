@@ -1,0 +1,28 @@
+using CMGTSA.FSM;
+using UnityEngine;
+
+public class EnemyStateController : MonoBehaviour
+{
+    [SerializeField]
+    private Blackboard blackBoard;
+
+    private AbstractEnemyMovingStrategy movingStrategy;
+
+    private BasicEnemyFSM enemyFSM;
+    private void OnEnable()
+    {
+        movingStrategy = GetComponent<AbstractEnemyMovingStrategy>();
+
+        if (enemyFSM == null)
+        {
+            enemyFSM = new BasicEnemyFSM(movingStrategy, ref blackBoard);
+        }
+
+        enemyFSM.Enter();
+    }
+
+    void Update()
+    {
+        enemyFSM.Step();
+    }
+}

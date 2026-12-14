@@ -16,15 +16,16 @@ namespace CMGTSA.FSM
         }
         public override void Enter()
         {
+            base.Enter();
+            movingStrategy.SetIdle(false);
             if (!followMovingTarget)
             {
-                //movingStrategy.MoveToTarget(blackboard.);
+                movingStrategy.MoveToStaticTarget(blackboard.targetPosition);
             }
             else
             {
                 movingStrategy.MoveToMovingTarget(blackboard.target);
             }
-            base.Enter();
         }
 
         // Called when the state is exited.
@@ -32,6 +33,7 @@ namespace CMGTSA.FSM
         public override void Exit()
         {
             base.Exit();
+            movingStrategy.SetIdle(true);
             movingStrategy.PlayerLost();
         }
 
@@ -39,8 +41,6 @@ namespace CMGTSA.FSM
         // The destination is updated only if the target is moving.
         public override void Step()
         {
-           
-
             base.Step();
         }
 

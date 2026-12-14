@@ -62,7 +62,6 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\IconViewInventoryPresenter.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\DogFSM.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\QuestProgress.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\Presenters\TMPQuestPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonSettings.cs" />
@@ -86,14 +85,11 @@
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\HighestDefenseSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\Util\AlgorithmsUtils.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Controllers\SingletonPlayerInventoryController.cs" />
+    <Compile Include="Assets\Scripts\Enemy\States\IdleState.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ListViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\FloodfillSpawner.cs" />
     <Compile Include="Assets\Scripts\Util\DamageData.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonGraphController.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\IdleState.cs" />
-    <Compile Include="Assets\Scripts\States\PlayerController.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\AlignToState.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\HideState.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\DijkstraPathFindingAlgorithm.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\ListViewInventoryPresenter.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\PathFindMoveToState.cs" />
@@ -101,13 +97,11 @@
     <Compile Include="Assets\Scripts\Dungeon\Graph.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ModelViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerAttackController.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\PatrolFSM.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\BFSPathFindingAlgorithm.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\PlayerEquipmentPresenter.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\Quest.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestGiver.cs" />
     <Compile Include="Assets\Scripts\GameSystems\MoneyPresenter.cs" />
-    <Compile Include="Assets\Scripts\States\EnemyController.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\EquipmentItem\EquipmentItemData.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\BasicEnemyFSM.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\2DScene\Chest.cs" />
@@ -149,10 +143,9 @@
     <Compile Include="Assets\Scripts\Enemy\Movement\AbstractEnemyMovingStrategy.cs" />
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyObserver.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ItemPresenter.cs" />
-    <Compile Include="Assets\Scripts\States\DogModeController.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\QuestObjective.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\SeekAndAttackFSM.cs" />
     <Compile Include="Assets\Scripts\Util\TestSwitchScene.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Movement\EnemyStateController.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Transition.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\InventoryType.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\AStarPathFindingalgorithm.cs" />
@@ -162,10 +155,8 @@
     <Compile Include="Assets\Scripts\Util\GameEventDataBase.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\IntValue.cs" />
     <Compile Include="Assets\Scripts\Player\Presenters\AbstractXPPresenter.cs" />
-    <Compile Include="Assets\Scripts\States\DogVFXController.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\IconViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\AbstractPathFinderAlgorithm.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\CatFSM.cs" />
     <Compile Include="Assets\Scripts\Player\Presenters\HPBarPresenter.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Blackboard.cs" />
     <Compile Include="Assets\Scripts\Util\EventBus.cs" />

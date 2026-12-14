@@ -12,13 +12,13 @@ public class FollowPlayerEnemyMoveStrategy : AbstractEnemyMovingStrategy
 
     private void FixedUpdate()
     {
-        if (inKnockBack) return;
+        if (inKnockBack || isIdle) return;
         //transform.position = Vector3.MoveTowards(transform.position, playerPos.position, speed * Time.deltaTime);
         if (playerPos != null)
         {
             moveVector = (playerPos.position - transform.position).normalized;
         }
-        else
+        else if(staticTarget != Vector3.zero)
         {
             moveVector = (staticTarget - transform.position).normalized;
         }
