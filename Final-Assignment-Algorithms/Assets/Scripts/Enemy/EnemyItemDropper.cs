@@ -10,14 +10,8 @@ public class EnemyItemDropper : MonoBehaviour
     [SerializeField]
     private GameObject itemObjectPrefab;
 
-    private void Start()
+    public void DropItems(Enemy enemy)
     {
-        inventory = GetComponent<Inventory>();
-    }
-
-    private void DropItems(EnemyDieEvent enemyDieEvent)
-    {
-        Enemy enemy = enemyDieEvent.enemy;
         int dropAmount = Random.Range(enemy.MinItemDropAmount, enemy.MaxItemDropAmount);
         for (int i = 0; i < dropAmount; i++)
         {
@@ -35,13 +29,14 @@ public class EnemyItemDropper : MonoBehaviour
         }
     }
 
-    private void OnEnable()
-    {
-        EventBus<EnemyDieEvent>.OnEventPublished += DropItems;
-    }
 
-    private void OnDisable()
-    {
-        EventBus<EnemyDieEvent>.OnEventPublished -= DropItems;
-    }
+    //private void OnEnable()
+    //{
+    //    EventBus<EnemyDieEvent>.OnEventPublished += DropItems;
+    //}
+
+    //private void OnDisable()
+    //{
+    //    EventBus<EnemyDieEvent>.OnEventPublished -= DropItems;
+    //}
 }

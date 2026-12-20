@@ -3,6 +3,8 @@ using UnityEngine;
 public class EnemyDieController : EnemyObserver
 {
     private bool isDead = false;
+    [SerializeField]
+    private EnemyItemDropper dropper;
     protected override void OnEnemyCreated(Enemy enemy)
     {
         //nothing for now
@@ -16,6 +18,7 @@ public class EnemyDieController : EnemyObserver
             {
                 EventBus<EnemyDieEvent>.Publish(new EnemyDieEvent(enemy));
                 isDead = true;
+                dropper.DropItems(enemy);
                 Destroy(gameObject);
 
             }

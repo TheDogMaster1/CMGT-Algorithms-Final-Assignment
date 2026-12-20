@@ -5,6 +5,9 @@ public class PlayerVFXController : PlayerObserver
     [SerializeField]
     private Animator _animator;
 
+    [SerializeField]
+    private ParticleSystem levelUpParticles;
+
     private void Start()
     {
         _animator = GetComponentInChildren<Animator>();
@@ -14,5 +17,10 @@ public class PlayerVFXController : PlayerObserver
     {
         if (playerData.invulnerable) return;
         _animator.Play("PlayerHit");
+    }
+
+    protected override void OnLevelUp(PlayerData playerData)
+    {
+        levelUpParticles.Play();
     }
 }

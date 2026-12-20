@@ -39,6 +39,11 @@ public class PlayerMoveController : PlayerObserver
         Invoke("RegainControl", 0.07f);
     }
 
+    protected override void OnLevelUp(PlayerData playerData)
+    {
+        //nothing needed;
+    }
+
     private void RegainControl()
     {
         inKnockBack = false;

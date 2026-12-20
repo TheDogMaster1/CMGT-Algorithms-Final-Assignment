@@ -12,6 +12,7 @@ public class EnemyStateController : MonoBehaviour
     private void OnEnable()
     {
         movingStrategy = GetComponent<AbstractEnemyMovingStrategy>();
+        blackBoard.target = FindAnyObjectByType<PlayerController>().transform;
 
         if (enemyFSM == null)
         {

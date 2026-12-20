@@ -76,6 +76,7 @@
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\ZtoAItemSortStrategy.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\Reward.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\ItemData.cs" />
+    <Compile Include="Assets\Scripts\Enemy\EnemySpawner.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\_OtherGameRelatedPresenters(No need to change)\DialoguePresenter.cs" />
     <Compile Include="Assets\DebugDrawingExtension\DebugExtension.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\PathFindMovingStrategy.cs" />
@@ -144,13 +145,15 @@
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyObserver.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ItemPresenter.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\QuestObjective.cs" />
-    <Compile Include="Assets\Scripts\Util\TestSwitchScene.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\EnemyStateController.cs" />
+    <Compile Include="Assets\Scripts\Util\TestSwitchScene.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Transition.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\InventoryType.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Presenters\HPBarEnemyHealthPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\AStarPathFindingalgorithm.cs" />
     <Compile Include="Assets\Scripts\Player\FollowPathController.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\ConsumableItemData.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Presenters\AbstractEnemyHealthPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\AtoZItemSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\Util\GameEventDataBase.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\IntValue.cs" />

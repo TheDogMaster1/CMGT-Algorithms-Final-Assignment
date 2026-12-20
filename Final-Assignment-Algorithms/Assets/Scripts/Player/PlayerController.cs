@@ -23,6 +23,7 @@ public class PlayerController : MonoBehaviour
     private DamageData damageData;
 
     public event Action<PlayerData, Enemy> onPlayerHit;
+    public event Action<PlayerData> onLevelUp;
 
     public static Action onInteract;
     public static Action onAttack;
@@ -35,6 +36,7 @@ public class PlayerController : MonoBehaviour
         else Debug.LogError("No inital sword set");
         if (initalArmor != null) armor = new ArmorItem(initalArmor);
         else Debug.LogError("No inital armor set");
+        playerData.currentHp = playerData.maxHp;
     }
 
     private void GetHit(PlayerHitEvent playerHitEvent)
@@ -54,10 +56,11 @@ public class PlayerController : MonoBehaviour
         onPlayerHit?.Invoke(playerData, playerHitEvent.enemy);
     }
 
-    private void OnLevelUp(int level)
+    private void OnLevelUp()
     {
         playerData.maxHp += 1;
-        onPlayerHit?.Invoke(playerData, null);
+        playerData.currentHp += 1;
+        onLevelUp?.Invoke(playerData);
     }
 
     public void Interact(InputAction.CallbackContext context)
