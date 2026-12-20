@@ -105,6 +105,7 @@
     <Compile Include="Assets\Scripts\GameSystems\MoneyPresenter.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\EquipmentItem\EquipmentItemData.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\BasicEnemyFSM.cs" />
+    <Compile Include="Assets\Scripts\Player\Presenters\XPTextPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\2DScene\Chest.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\TMPNumberPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\3DScene\ItemInfoDisplayer.cs" />
@@ -120,10 +121,12 @@
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\HighestAttackSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\Inventory.cs" />
     <Compile Include="Assets\Scripts\Player\MouseClickController.cs" />
+    <Compile Include="Assets\Scripts\Player\Presenters\AbstractCurrentLevelPresenter.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerData.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\NewestItemSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFinder.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\3DScene\GoblinItemContainer.cs" />
+    <Compile Include="Assets\Scripts\Player\Presenters\TextCurrentLevelPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\TileMapGenerator.cs" />
     <Compile Include="Assets\Scripts\Sample\HelloDebugDrawing.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\FollowPlayerEnemyMoveStrategy.cs" />
@@ -142,6 +145,7 @@
     <Compile Include="Assets\Scripts\Dungeon\DungeonAddAssets.cs" />
     <Compile Include="Assets\Scripts\Inventory\Items\ItemObject.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\AbstractEnemyMovingStrategy.cs" />
+    <Compile Include="Assets\Scripts\Player\Presenters\HPTextPresenter.cs" />
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyObserver.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ItemPresenter.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\QuestObjective.cs" />

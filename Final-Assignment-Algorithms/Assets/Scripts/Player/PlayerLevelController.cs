@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class PlayerLevelController : MonoBehaviour
 {
-    public static Action onLevelUp;
+    public static Action<int> onLevelUp;
 
     public delegate void OnXpChange(int currentXp, int maxXp);
     public static event OnXpChange onXpChange;
@@ -57,7 +57,7 @@ public class PlayerLevelController : MonoBehaviour
             if (previousLevel < currentLevel)
             {
                 Debug.Log("leveled up to level " + currentLevel);
-                onLevelUp?.Invoke();
+                onLevelUp?.Invoke(currentLevel);
             }
 
             if (currentLevel != levelXpRequirements.Length + 1)

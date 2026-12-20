@@ -56,7 +56,7 @@ public class PlayerController : MonoBehaviour
         onPlayerHit?.Invoke(playerData, playerHitEvent.enemy);
     }
 
-    private void OnLevelUp()
+    private void OnLevelUp(int level)
     {
         playerData.maxHp += 1;
         playerData.currentHp += 1;

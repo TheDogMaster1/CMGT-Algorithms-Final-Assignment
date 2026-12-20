@@ -485,14 +485,10 @@ PrefabInstance:
       propertyPath: hpBarWhite
       value: 
       objectReference: {fileID: 11733515}
-    - target: {fileID: 475449430937757483, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
-      propertyPath: hpBarWhiteDecreaseSpeed
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 2625884614297415964, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
-      propertyPath: playerData.maxHp
-      value: 2
-      objectReference: {fileID: 0}
+    - target: {fileID: 952080887645890246, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: healthText
+      value: 
+      objectReference: {fileID: 1727778608}
     - target: {fileID: 4778179770061875216, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
       propertyPath: m_Name
       value: Player
@@ -805,6 +801,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1727778608 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2582444532216487079, guid: bf40505e95bfcd748b155ef15d5d2996, type: 3}
+  m_PrefabInstance: {fileID: 1097790806979956831}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1834909212 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4778179770061875216, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
