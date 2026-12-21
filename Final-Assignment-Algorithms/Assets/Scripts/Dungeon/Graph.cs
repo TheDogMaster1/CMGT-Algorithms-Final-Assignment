@@ -48,15 +48,15 @@ public class Graph<T>
 
     public bool BFSGraphSearch(HashSet<T> visited)
     {
-        T firstroom = ReturnNodesList()[0];
-        if (visited.Contains(firstroom))
+        T firstNode = ReturnNodesList()[0];
+        if (visited.Contains(firstNode))
         {
-            firstroom = ReturnNodesList()[1];
+            firstNode = ReturnNodesList()[1];
         }
         Queue<T> queue = new();
-        queue.Enqueue(firstroom);
+        queue.Enqueue(firstNode);
 
-        visited.Add(firstroom);
+        visited.Add(firstNode);
         while (queue.Count > 0)
         {
             T currentRoom = queue.Dequeue();
@@ -69,6 +69,29 @@ public class Graph<T>
         }
         bool everythingIsVisitable = ReturnGraphLength() == visited.Count;
         return everythingIsVisitable;
+    }
+
+    public List<T> ReturnGraphOrderedByBFS()
+    {
+        List<T> orderedList = new();
+        HashSet<T> visited = new();
+        T firstNode = ReturnNodesList()[0];
+        Queue<T> queue = new();
+        queue.Enqueue(firstNode);
+
+        visited.Add(firstNode);
+        while (queue.Count > 0)
+        {
+            T currentRoom = queue.Dequeue();
+            orderedList.Add(currentRoom);
+            foreach (T neighbor in ReturnAdjacents(currentRoom))
+            {
+                if (visited.Contains(neighbor)) continue;
+                queue.Enqueue(neighbor);
+                visited.Add(neighbor);
+            }
+        }
+        return orderedList;
     }
 
     public void DFSGraphMaker(HashSet<T> visited, T currentNode, Graph<T> usedGraph)

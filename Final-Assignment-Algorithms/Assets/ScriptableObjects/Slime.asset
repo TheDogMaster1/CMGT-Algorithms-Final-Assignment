@@ -15,7 +15,7 @@ MonoBehaviour:
   ID: 0
   maxHP: 2
   speed: 2
-  xp: 2
+  xp: 1
   money: 100
   minItemDropAmount: 3
   maxItemDropAmount: 4

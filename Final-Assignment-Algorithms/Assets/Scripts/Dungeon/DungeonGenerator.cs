@@ -96,6 +96,7 @@ public class DungeonGenerator : DungeonSettings
         doneRooms.Clear();
         doors.Clear();
         graphController.GetRoomGraph().ClearGraph();
+        graphController.GetDFSGraph().ClearGraph();
         marchingSquares.ResetHashSet();
         random = new();
         currentDoor = new();

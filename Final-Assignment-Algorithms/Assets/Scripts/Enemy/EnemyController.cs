@@ -10,9 +10,6 @@ public class EnemyController : MonoBehaviour
     public event Action<Enemy> onEnemyCreated;
     public event Action<Enemy, Transform> onHit;
 
-    public event Action<Transform> onPlayerFound;
-    public event Action onPlayerLost;
-
     void Start()
     {
         enemy = enemyData.CreateEnemy(transform);

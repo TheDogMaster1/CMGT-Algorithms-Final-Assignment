@@ -32,15 +32,11 @@ public abstract class AbstractEnemyMovingStrategy : MonoBehaviour
     {
         enemyController.onEnemyCreated += OnEnemyCreated;
         enemyController.onHit += OnEnemyHit;
-        enemyController.onPlayerFound += MoveToMovingTarget;
-        enemyController.onPlayerLost += PlayerLost;
     }
 
     private void OnDisable()
     {
         enemyController.onEnemyCreated -= OnEnemyCreated;
         enemyController.onHit -= OnEnemyHit;
-        enemyController.onPlayerFound -= MoveToMovingTarget;
-        enemyController.onPlayerLost -= PlayerLost;
     }
 }

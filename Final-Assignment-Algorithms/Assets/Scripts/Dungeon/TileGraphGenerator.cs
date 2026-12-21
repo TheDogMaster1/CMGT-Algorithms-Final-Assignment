@@ -102,6 +102,7 @@ public class TileGraphGenerator : DungeonSettings
         }
 
         player.transform.position = new Vector3(dGen.GetDoneRooms()[0].center.x, dGen.GetDoneRooms()[0].center.y, 0);
+        if (autoContinue) onScriptComplete?.Invoke();
     }
 
     private List<Vector3> GetNeighbors(Vector3 node)

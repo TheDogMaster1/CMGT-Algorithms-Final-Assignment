@@ -522,15 +522,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 29b5f0561d2fb4572b787e98fd522e1b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  itemDatas:
-  - {fileID: 11400000, guid: 4fa00e51673217e4ba0cc6222b7c5442, type: 2}
-  - {fileID: 11400000, guid: 4fa00e51673217e4ba0cc6222b7c5442, type: 2}
-  - {fileID: 11400000, guid: 4fa00e51673217e4ba0cc6222b7c5442, type: 2}
-  - {fileID: 11400000, guid: 4fa00e51673217e4ba0cc6222b7c5442, type: 2}
-  - {fileID: 11400000, guid: 4fa00e51673217e4ba0cc6222b7c5442, type: 2}
-  - {fileID: 11400000, guid: 5a0d342b5263f8d45b5a33b5d8c5cd37, type: 2}
-  - {fileID: 11400000, guid: 5a0d342b5263f8d45b5a33b5d8c5cd37, type: 2}
-  - {fileID: 11400000, guid: 5a0d342b5263f8d45b5a33b5d8c5cd37, type: 2}
+  itemDatas: []
   items: []
   itemSortingStrategies: []
   strategyIndex: 0

@@ -74,6 +74,7 @@
     <Compile Include="Assets\Scripts\States\StateMachine\AttackState.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\InventoryPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\ZtoAItemSortStrategy.cs" />
+    <Compile Include="Assets\Scripts\Dungeon\EnemySpawnerGenerator.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\Reward.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\ItemData.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemySpawner.cs" />

@@ -168,4 +168,9 @@ public class DungeonGraphController : DungeonSettings
     {
         return roomGraph;
     }
+
+    public Graph<RectInt> GetDFSGraph()
+    {
+        return dfsGraph;
+    }
 }
