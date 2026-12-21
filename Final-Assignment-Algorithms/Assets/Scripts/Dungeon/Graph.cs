@@ -71,7 +71,7 @@ public class Graph<T>
         return everythingIsVisitable;
     }
 
-    public List<T> ReturnGraphOrderedByBFS()
+    public List<T> ReturnGraphOrderedByBFS(List<T> roomList = null)
     {
         List<T> orderedList = new();
         HashSet<T> visited = new();
@@ -83,7 +83,10 @@ public class Graph<T>
         while (queue.Count > 0)
         {
             T currentRoom = queue.Dequeue();
-            orderedList.Add(currentRoom);
+            if (roomList == null || roomList.Contains(currentRoom))
+            {
+                orderedList.Add(currentRoom);
+            }
             foreach (T neighbor in ReturnAdjacents(currentRoom))
             {
                 if (visited.Contains(neighbor)) continue;

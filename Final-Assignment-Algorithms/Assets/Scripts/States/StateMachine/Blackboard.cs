@@ -28,6 +28,9 @@ namespace CMGTSA.FSM
         // Distance within which the dog will start chasing the target
         public float chaseRange = 2.5f;
 
+        [SerializeField]
+        private bool drawChaseRange = false;
+
         private void Awake()
         {
             SpawnPoint = stateOwnerTransform.position;
@@ -48,6 +51,7 @@ namespace CMGTSA.FSM
 
         private void OnDrawGizmos()
         {
+            if (!drawChaseRange) return;
             Gizmos.color = Color.green;
             Gizmos.DrawSphere(targetPosition, .1f);
             Gizmos.DrawWireSphere(stateOwnerTransform.position, chaseRange);

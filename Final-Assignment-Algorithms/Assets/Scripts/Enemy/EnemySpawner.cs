@@ -7,7 +7,10 @@ public class EnemySpawner : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        Instantiate(enemyPrefab, transform.position, Quaternion.identity);
+        if (enemyPrefab != null)
+        {
+            Instantiate(enemyPrefab, transform.position, Quaternion.identity);
+        }
     }
 
     public void SpawnEnemy(GameObject pEnemyPrefab)
