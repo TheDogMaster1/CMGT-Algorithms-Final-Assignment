@@ -8,6 +8,6 @@ public class XPTextPresenter : AbstractXPPresenter
 
     protected override void OnXPChange(int currentXp, int maxXP)
     {
-        XpText.text = $"({currentXp},{maxXP})";
+        XpText.text = $"({currentXp}, {maxXP})";
     }
 }

@@ -1,3 +1,4 @@
+using CMGTSA.Inventory;
 using System;
 using UnityEngine;
 
@@ -22,12 +23,20 @@ public class QuestController : MonoBehaviour
     {
         EventBus<EnemyDieEvent>.OnEventPublished += UpdateEnemyProgress;
         money.onValueChange += UpdateGoldProgress;
+        ItemContainer.onGetConsumableItem += UpdateItemProgress;
+        ItemObject.onGetConsumableItem += UpdateItemProgress;
+        ItemContainer.onGetEquipmentItem += UpdateItemProgress;
+        ItemObject.onGetEquipmentItem += UpdateItemProgress;
     }
 
     private void OnDisable()
     {
         EventBus<EnemyDieEvent>.OnEventPublished -= UpdateEnemyProgress;
         money.onValueChange -= UpdateGoldProgress;
+        ItemContainer.onGetConsumableItem -= UpdateItemProgress;
+        ItemObject.onGetConsumableItem -= UpdateItemProgress;
+        ItemContainer.onGetEquipmentItem -= UpdateItemProgress;
+        ItemObject.onGetEquipmentItem -= UpdateItemProgress;
     }
 
     public void SetQuest(Quest pQuest)
@@ -57,6 +66,18 @@ public class QuestController : MonoBehaviour
         {
             if (objective.type != EObjectiveType.collectGold || objective.isCompleted) continue;
             objective.currentAmount += valueChange;
+            updateQuestProgress?.Invoke(currentQuest);
+        }
+    }
+
+    private void UpdateItemProgress(Item item)
+    {
+        Debug.Log("Updating item quest");
+        if (currentQuest.quest == null) return;
+        foreach(var objective in currentQuest.objectives)
+        {
+            if (objective.type != EObjectiveType.collectItem || objective.objectiveID != item.Id || objective.isCompleted) continue;
+            objective.currentAmount++;
             updateQuestProgress?.Invoke(currentQuest);
         }
     }

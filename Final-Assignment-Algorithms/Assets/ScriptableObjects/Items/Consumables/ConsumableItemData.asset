@@ -18,4 +18,4 @@ MonoBehaviour:
   StackSize: 99
   itemIcon: {fileID: 1365651315, guid: ba00d2cc9cfe3aa4dbabe584112b29a8, type: 3}
   itemModel: {fileID: 0}
-  healing: 0
+  healing: 10

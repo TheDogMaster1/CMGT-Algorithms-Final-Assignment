@@ -55,7 +55,6 @@ public class FollowPlayerEnemyMoveStrategy : AbstractEnemyMovingStrategy
     }
     public override void PlayerLost()
     {
-        Debug.Log("player lost");
         rb.linearVelocity = Vector2.zero;
         playerPos = null;
     }

@@ -30,7 +30,8 @@ public class Quest : ScriptableObject
 public enum EObjectiveType
 {
     killEnemies,
-    collectGold
+    collectGold,
+    collectItem
 }
 
 
