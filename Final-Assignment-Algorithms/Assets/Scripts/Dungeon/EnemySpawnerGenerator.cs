@@ -10,9 +10,7 @@ public class EnemySpawnerGenerator : DungeonSettings
     private EnemyTier[] enemyTiers;
     private DungeonGenerator dungeonGenerator;
     private DungeonGraphController graphController;
-    [SerializeField]
-    private List<RectInt> roomList;
-    private void Start()
+    private void Awake()
     {
         dungeonGenerator = GetComponent<DungeonGenerator>();
         graphController = GetComponent<DungeonGraphController>();
@@ -23,16 +21,9 @@ public class EnemySpawnerGenerator : DungeonSettings
         StartCoroutine(GenerateSpawners());
     }
 
-    private void Update()
-    {
-        for (int i = 0; i < roomList.Count; i++)
-        {
-            AlgorithmsUtils.DebugRectInt(roomList[i], Color.white);
-        }
-    }
-
     private IEnumerator GenerateSpawners()
     {
+        yield return null;
         if (enemyTiers.Length == 0)
         {
             Debug.Log("No enemy tiers, so won't spawn any enemies");
@@ -40,7 +31,7 @@ public class EnemySpawnerGenerator : DungeonSettings
         }
         var graph = graphController.GetRoomGraph();
         var doneRoomList = dungeonGenerator.GetDoneRooms();
-        roomList = graph.ReturnGraphOrderedByBFS(doneRoomList);
+        var roomList = graph.ReturnGraphOrderedByBFS(doneRoomList);
         int currentTier = 1;
         Debug.Log("Spawning squares");
         for (int i = 0; i < roomList.Count; i++)
@@ -60,7 +51,7 @@ public class EnemySpawnerGenerator : DungeonSettings
                 //Vector3 spawnPoint = new Vector3(roomlist[i].center.x, roomlist[i].center.y, 0);
                 int enemyToSpawnInt = Random.Range(0, enemyTiers[currentTier - 1].enemies.Length);
                 Instantiate(enemyTiers[currentTier - 1].enemies[enemyToSpawnInt], spawnPoint, Quaternion.identity);
-            yield return Wait();
+                if (waitType != WaitType.instant) yield return Wait();
             }
         }
     }

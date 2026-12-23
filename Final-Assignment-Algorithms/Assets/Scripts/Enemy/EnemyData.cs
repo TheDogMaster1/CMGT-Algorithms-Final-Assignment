@@ -27,8 +27,8 @@ public class Enemy
     public int MaxHP => maxHP;
     private int maxHP;
     public int currentHP;
-    public float Speed => speed;
-    private float speed;
+
+    public float speed;
     public int Xp => xp;
     private int xp;
     public int Money => money;

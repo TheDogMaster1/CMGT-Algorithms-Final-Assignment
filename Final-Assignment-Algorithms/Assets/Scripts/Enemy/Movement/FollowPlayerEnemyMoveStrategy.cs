@@ -12,7 +12,7 @@ public class FollowPlayerEnemyMoveStrategy : AbstractEnemyMovingStrategy
 
     private void FixedUpdate()
     {
-        if (inKnockBack || isIdle) return;
+        if (inKnockBack) return;
         //transform.position = Vector3.MoveTowards(transform.position, playerPos.position, speed * Time.deltaTime);
         if (playerPos != null)
         {
@@ -22,7 +22,7 @@ public class FollowPlayerEnemyMoveStrategy : AbstractEnemyMovingStrategy
         {
             moveVector = (staticTarget - transform.position).normalized;
         }
-        rb.linearVelocity = moveVector * enemy.Speed;
+        rb.linearVelocity = moveVector * enemy.speed;
     }
 
     protected override void OnEnemyHit(Enemy enemy, Transform playerTransform)

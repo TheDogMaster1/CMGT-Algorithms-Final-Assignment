@@ -23,4 +23,9 @@ public class PlayerVFXController : PlayerObserver
     {
         levelUpParticles.Play();
     }
+
+    protected override void OnGameOver()
+    {
+        //maybe add a gameover animation
+    }
 }

@@ -85,7 +85,7 @@ public class PathFindMovingStrategy : AbstractEnemyMovingStrategy
 
     private void FixedUpdate()
     {
-        if (!inKnockBack && !isIdle) rb.linearVelocity = moveVector * enemy.Speed;
+        if (!inKnockBack) rb.linearVelocity = moveVector * enemy.speed;
         //Debug.Log(enemy);
     }
 

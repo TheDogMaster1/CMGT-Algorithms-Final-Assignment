@@ -87,11 +87,13 @@
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\HighestDefenseSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\Util\AlgorithmsUtils.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Controllers\SingletonPlayerInventoryController.cs" />
+    <Compile Include="Assets\Scripts\Player\Presenters\AbstractGameOverPresenter.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\IdleState.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ListViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\FloodfillSpawner.cs" />
     <Compile Include="Assets\Scripts\Util\DamageData.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonGraphController.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Presenters\TextEnemyHealthPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\DijkstraPathFindingAlgorithm.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\ListViewInventoryPresenter.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\PathFindMoveToState.cs" />
@@ -99,6 +101,7 @@
     <Compile Include="Assets\Scripts\Dungeon\Graph.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ModelViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerAttackController.cs" />
+    <Compile Include="Assets\Scripts\Player\Presenters\ScreenGameOverPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\BFSPathFindingAlgorithm.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\PlayerEquipmentPresenter.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\Quest.cs" />
@@ -109,6 +112,7 @@
     <Compile Include="Assets\Scripts\Player\Presenters\XPTextPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\2DScene\Chest.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\TMPNumberPresenter.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Presenters\BarEnemyHealthPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\3DScene\ItemInfoDisplayer.cs" />
     <Compile Include="Assets\Scripts\Dungeon\NavMeshBaker.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\MoveToState.cs" />
@@ -154,7 +158,6 @@
     <Compile Include="Assets\Scripts\Util\TestSwitchScene.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Transition.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\InventoryType.cs" />
-    <Compile Include="Assets\Scripts\Enemy\Presenters\HPBarEnemyHealthPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\AStarPathFindingalgorithm.cs" />
     <Compile Include="Assets\Scripts\Player\FollowPathController.cs" />
     <Compile Include="Assets\Scripts\ScriptableObjects\ConsumableItemData.cs" />

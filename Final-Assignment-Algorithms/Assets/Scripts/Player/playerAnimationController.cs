@@ -4,6 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerAnimationController : MonoBehaviour
 {
     private Animator animator;
+    private bool gameOver = false;
     void Start()
     {
         animator = GetComponent<Animator>();
@@ -11,6 +12,7 @@ public class PlayerAnimationController : MonoBehaviour
 
     public void Move(InputAction.CallbackContext context)
     {
+        if (gameOver) return;
         Vector2 moveVector = context.ReadValue<Vector2>();
         if (moveVector.magnitude == 0)
         {
@@ -26,7 +28,12 @@ public class PlayerAnimationController : MonoBehaviour
         }
     }
 
-    public void Attack()
+    private void OnGameOver()
+    {
+        gameOver = true;
+    }
+
+    private void Attack()
     {
         animator.SetTrigger("Attack");
     }
@@ -34,10 +41,12 @@ public class PlayerAnimationController : MonoBehaviour
     private void OnEnable()
     {
         PlayerController.onAttack += Attack;
+        PlayerController.onGameOver += OnGameOver;
     }
 
     private void OnDisable()
     {
         PlayerController.onAttack -= Attack;
+        PlayerController.onGameOver -= OnGameOver;
     }
 }

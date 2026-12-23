@@ -39,6 +39,10 @@ public class DungeonGenerator : DungeonSettings
     [SerializeField]
     private bool generateOnStartUp = false;
 
+    [Space(10)]
+    [SerializeField]
+    private bool debugDraw = true;
+
     private DungeonGraphController graphController;
     private TileMapGenerator tileMapGen;
     private MarchingSquareSpawner marchingSquares;
@@ -65,6 +69,7 @@ public class DungeonGenerator : DungeonSettings
 
     private void Update()
     {
+        if (!debugDraw) return;
         for (int i = 0; i < toDoRooms.Count; i++)
         {
             AlgorithmsUtils.DebugRectInt(toDoRooms[i], Color.red);

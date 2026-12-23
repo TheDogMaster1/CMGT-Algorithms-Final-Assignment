@@ -27,6 +27,7 @@ public class PlayerController : MonoBehaviour
 
     public static Action onInteract;
     public static Action onAttack;
+    public static Action onGameOver;
     public static Action<SwordItem, ArmorItem> sendEquipment;
 
     private void Start()
@@ -49,9 +50,13 @@ public class PlayerController : MonoBehaviour
                 damageTaken = 0;
             }
             playerData.currentHp -= damageTaken;
+            if (playerData.currentHp <= 0)
+            {
+                onGameOver?.Invoke();
+            }
             Debug.Log("Damaged");
             playerData.invulnerable = true;
-            Invoke("StopInvulnerability", playerData.invulnerabilityTime);
+            Invoke(nameof(StopInvulnerability), playerData.invulnerabilityTime);
         }
         onPlayerHit?.Invoke(playerData, playerHitEvent.enemy);
     }

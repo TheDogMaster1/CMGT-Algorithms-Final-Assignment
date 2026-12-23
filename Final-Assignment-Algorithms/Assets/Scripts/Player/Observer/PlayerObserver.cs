@@ -9,15 +9,19 @@ public abstract class PlayerObserver : MonoBehaviour
 
     protected abstract void OnLevelUp(PlayerData playerData);
 
+    protected abstract void OnGameOver();
+
     private void OnEnable()
     {
         playerController.onPlayerHit += OnPlayerHit;
         playerController.onLevelUp += OnLevelUp;
+        PlayerController.onGameOver += OnGameOver;
     }
 
     private void OnDisable()
     {
         playerController.onPlayerHit -= OnPlayerHit;
         playerController.onLevelUp -= OnLevelUp;
+        PlayerController.onGameOver -= OnGameOver;
     }
 }

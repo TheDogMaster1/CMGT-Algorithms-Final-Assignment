@@ -22,6 +22,11 @@ public class HPBarPresenter : PlayerObserver
         StartCoroutine(ChangeHPWhite(playerData));
     }
 
+    protected override void OnGameOver()
+    {
+        //nothing needed
+    }
+
     private void ChangeHP(PlayerData playerData)
     {
         hpBar.fillAmount = (float)playerData.currentHp / (float)playerData.maxHp;

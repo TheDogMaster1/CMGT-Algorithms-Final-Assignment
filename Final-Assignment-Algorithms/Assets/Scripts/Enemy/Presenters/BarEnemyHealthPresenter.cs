@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class HPBarEnemyHealthPresenter : AbstractEnemyHealthPresenter
+public class BarEnemyHealthPresenter : AbstractEnemyHealthPresenter
 {
     [SerializeField]
     private Image hpBar;

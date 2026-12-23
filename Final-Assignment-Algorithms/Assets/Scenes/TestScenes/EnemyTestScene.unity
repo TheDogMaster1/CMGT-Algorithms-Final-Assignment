@@ -390,7 +390,8 @@ MonoBehaviour:
   overlapAmount: 1
   seeded: 1
   seed: 5
-  generateOnStartUp: 0
+  generateOnStartUp: 1
+  debugDraw: 0
 --- !u!4 &245088760
 Transform:
   m_ObjectHideFlags: 0
@@ -422,22 +423,13 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   autoContinue: 0
-  waitType: 1
+  waitType: 0
   secondsToWait: 0.2
   enemyTiers:
   - enemies:
-    - {fileID: 485806946}
+    - {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
     minSpawnAmmount: 3
     maxSpawnAmmount: 3
-  - enemies:
-    - {fileID: 1042941497}
-    minSpawnAmmount: 1
-    maxSpawnAmmount: 1
-  - enemies:
-    - {fileID: 778479064}
-    minSpawnAmmount: 2
-    maxSpawnAmmount: 2
-  roomList: []
 --- !u!1 &485806946
 GameObject:
   m_ObjectHideFlags: 0

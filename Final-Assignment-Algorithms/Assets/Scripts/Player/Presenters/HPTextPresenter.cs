@@ -14,4 +14,9 @@ public class HPTextPresenter : PlayerObserver
     {
         healthText.text = $"({playerData.currentHp}, {playerData.maxHp})";
     }
+
+    protected override void OnGameOver()
+    {
+        //nothing needed;
+    }
 }

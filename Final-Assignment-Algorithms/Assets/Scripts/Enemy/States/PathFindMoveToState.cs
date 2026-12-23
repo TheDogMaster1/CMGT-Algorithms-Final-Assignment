@@ -17,7 +17,6 @@ namespace CMGTSA.FSM
         public override void Enter()
         {
             base.Enter();
-            movingStrategy.SetIdle(false);
             if (!followMovingTarget)
             {
                 movingStrategy.MoveToStaticTarget(blackboard.targetPosition);
@@ -39,7 +38,6 @@ namespace CMGTSA.FSM
         public override void Exit()
         {
             base.Exit();
-            movingStrategy.SetIdle(true);
             movingStrategy.PlayerLost();
         }
 

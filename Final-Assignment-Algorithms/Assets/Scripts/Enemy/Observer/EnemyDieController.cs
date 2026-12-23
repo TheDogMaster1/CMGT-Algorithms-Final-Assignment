@@ -24,4 +24,9 @@ public class EnemyDieController : EnemyObserver
             }
         }
     }
+
+    protected override void OnGameOver()
+    {
+        //nothing needed
+    }
 }
