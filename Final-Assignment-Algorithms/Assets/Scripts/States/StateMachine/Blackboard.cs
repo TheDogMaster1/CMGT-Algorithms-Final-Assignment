@@ -55,6 +55,8 @@ namespace CMGTSA.FSM
             Gizmos.color = Color.green;
             Gizmos.DrawSphere(targetPosition, .1f);
             Gizmos.DrawWireSphere(stateOwnerTransform.position, chaseRange);
+            Gizmos.color = Color.red;
+            Gizmos.DrawWireSphere(stateOwnerTransform.position, attackRange);
         }
     }
 }

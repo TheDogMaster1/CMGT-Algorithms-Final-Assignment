@@ -13,9 +13,9 @@ namespace CMGTSA.FSM
         public static Action onAttack;
         private float attackStartTime;
 
-        public AttackState(Transform pTransform, Transform pTarget, Blackboard pBlackboard)
+        public AttackState(Transform pTarget, Blackboard pBlackboard)
         {
-            transform = pTransform;
+            transform = pBlackboard.stateOwnerTransform;
             target = pTarget;
             blackboard = pBlackboard;
         }

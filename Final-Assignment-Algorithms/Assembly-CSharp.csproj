@@ -71,7 +71,6 @@
     <Compile Include="Assets\Scripts\Enemy\EnemyAnimationController.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyData.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\LowestHealingSortingStrategy.cs" />
-    <Compile Include="Assets\Scripts\States\StateMachine\AttackState.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\InventoryPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\ZtoAItemSortStrategy.cs" />
     <Compile Include="Assets\Scripts\Dungeon\EnemySpawnerGenerator.cs" />
@@ -134,6 +133,7 @@
     <Compile Include="Assets\Scripts\Player\Presenters\TextCurrentLevelPresenter.cs" />
     <Compile Include="Assets\Scripts\Dungeon\TileMapGenerator.cs" />
     <Compile Include="Assets\Scripts\Sample\HelloDebugDrawing.cs" />
+    <Compile Include="Assets\Scripts\Enemy\States\AttackState.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\FollowPlayerEnemyMoveStrategy.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestObject.cs" />
     <Compile Include="Assets\Scripts\Dungeon\TileGraphGenerator.cs" />
@@ -181,12 +181,12 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader" />
-    <None Include="Assets\ExternalAssets\dungeon-pack-free_version\VERSION.txt" />
+    <None Include="Assets\ExternalAssets\Gif-dungeon-pack-free_version\VERSION.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl" />
-    <None Include="Assets\ExternalAssets\dungeon-pack-free_version\README.txt" />
+    <None Include="Assets\ExternalAssets\Gif-dungeon-pack-free_version\README.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader" />
     <None Include="Assets\TextMesh Pro\Sprites\EmojiOne Attribution.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader" />
@@ -198,7 +198,7 @@
     <None Include="Assets\DebugDrawingExtension\readme.txt" />
     <None Include="Assets\TextMesh Pro\Resources\LineBreaking Following Characters.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader" />
-    <None Include="Assets\ExternalAssets\dungeon-pack-free_version\LICENCE.txt" />
+    <None Include="Assets\ExternalAssets\Gif-dungeon-pack-free_version\LICENCE.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader" />
     <None Include="Assets\TextMesh Pro\Fonts\LiberationSans - OFL.txt" />
