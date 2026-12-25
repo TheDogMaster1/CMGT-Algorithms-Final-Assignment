@@ -10,6 +10,7 @@ namespace CMGTSA.FSM
     {
         public Vector3 targetPosition;           // Target position for alignment or movement
         public Transform stateOwnerTransform;    // The transform of the FSM owner
+        public EnemyAnimationController enemyAnimator;
         public float attackInterval = 0.5f;      // Time between attacks
         public float distanceThreshold = 0.2f;   // Distance tolerance for reaching a destination
 

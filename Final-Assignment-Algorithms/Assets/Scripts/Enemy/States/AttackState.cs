@@ -24,8 +24,15 @@ namespace CMGTSA.FSM
         {
             base.Enter();
             attackStartTime = Time.time;
-            onAttack?.Invoke();
+            //onAttack?.Invoke();
+            blackboard.enemyAnimator.OnAttack();
             Debug.Log(transform.gameObject.name + " is attacking " + target.gameObject.name);
+        }
+
+        public override void Exit()
+        {
+            base.Exit();
+            blackboard.enemyAnimator.OnAttackFinish();
         }
 
         public bool FinishedAttacking()

@@ -427,14 +427,9 @@ MonoBehaviour:
   secondsToWait: 0.2
   enemyTiers:
   - enemies:
-    - {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
-    minSpawnAmmount: 1
-    maxSpawnAmmount: 2
-  - enemies:
-    - {fileID: 5564291945012026638, guid: 17b9dd4ffebe5294e80d3d50a119b893, type: 3}
     - {fileID: 7778778288490354831, guid: 86bf17bc3c848c0459c0316725fa2fc1, type: 3}
-    minSpawnAmmount: 2
-    maxSpawnAmmount: 3
+    minSpawnAmmount: 1
+    maxSpawnAmmount: 1
 --- !u!1 &485806946
 GameObject:
   m_ObjectHideFlags: 0

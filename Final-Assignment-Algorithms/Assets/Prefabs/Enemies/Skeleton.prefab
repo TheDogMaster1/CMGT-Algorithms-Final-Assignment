@@ -80,7 +80,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 1
-  m_Sprite: {fileID: 1638613005, guid: ea264961a6150634d99bcc33dfa2ae01, type: 3}
+  m_Sprite: {fileID: -2133332989, guid: 6a27c347c16c3de44bdead7706545da2, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -101,7 +101,7 @@ Animator:
   m_GameObject: {fileID: 437367556917803244}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 3405a7bc1cb2b92448f2a82a4a0cb9bc, type: 2}
+  m_Controller: {fileID: 9100000, guid: d8f1a3c861e446941938a7d36c6c322f, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -824,7 +824,7 @@ GameObject:
   - component: {fileID: 228992275211076296}
   - component: {fileID: 8563742842922164095}
   - component: {fileID: 6607824240499259679}
-  - component: {fileID: 2590661541951804244}
+  - component: {fileID: 3902419685355134738}
   - component: {fileID: 797468583004686735}
   - component: {fileID: 5030452879873883875}
   - component: {fileID: 7404460543039839172}
@@ -911,7 +911,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   enemyController: {fileID: 8563742842922164095}
   dropper: {fileID: 2174371632348336250}
---- !u!114 &2590661541951804244
+--- !u!114 &3902419685355134738
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -920,7 +920,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 7778778288490354831}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 942522142e7ea414bb79cc28d2c1fd5f, type: 3}
+  m_Script: {fileID: 11500000, guid: fecbbb6154b550a4694bbd688cafc74c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   blackBoard: {fileID: 5030452879873883875}
@@ -950,6 +950,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   targetPosition: {x: 0, y: 0, z: 0}
   stateOwnerTransform: {fileID: 3152853002692761324}
+  enemyAnimator: {fileID: 7060780316519614058}
   attackInterval: 0.5
   distanceThreshold: 0.05
   target: {fileID: 0}
@@ -957,7 +958,7 @@ MonoBehaviour:
   waitingTime: 1
   attackRange: 1
   chaseRange: 5
-  drawChaseRange: 0
+  drawChaseRange: 1
 --- !u!114 &7404460543039839172
 MonoBehaviour:
   m_ObjectHideFlags: 0

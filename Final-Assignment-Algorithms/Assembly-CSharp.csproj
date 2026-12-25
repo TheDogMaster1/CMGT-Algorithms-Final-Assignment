@@ -93,8 +93,10 @@
     <Compile Include="Assets\Scripts\Util\DamageData.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonGraphController.cs" />
     <Compile Include="Assets\Scripts\Enemy\Presenters\TextEnemyHealthPresenter.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Movement\AttackingEnemyStateController.cs" />
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\DijkstraPathFindingAlgorithm.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\InventoryPresenters\ListViewInventoryPresenter.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Movement\BasicEnemyStateController.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\PathFindMoveToState.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\FSM.cs" />
     <Compile Include="Assets\Scripts\Dungeon\Graph.cs" />
@@ -109,6 +111,7 @@
     <Compile Include="Assets\Scripts\ScriptableObjects\EquipmentItem\EquipmentItemData.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\BasicEnemyFSM.cs" />
     <Compile Include="Assets\Scripts\Player\Presenters\XPTextPresenter.cs" />
+    <Compile Include="Assets\Scripts\Enemy\States\AttackingEnemyFSM.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\2DScene\Chest.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\TMPNumberPresenter.cs" />
     <Compile Include="Assets\Scripts\Enemy\Presenters\BarEnemyHealthPresenter.cs" />
@@ -154,7 +157,6 @@
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyObserver.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ItemPresenter.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\QuestObjective.cs" />
-    <Compile Include="Assets\Scripts\Enemy\Movement\EnemyStateController.cs" />
     <Compile Include="Assets\Scripts\Util\TestSwitchScene.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Transition.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\InventoryType.cs" />
@@ -185,6 +187,7 @@
     <None Include="Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader" />
     <None Include="Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader" />
+    <None Include="Assets\ExternalAssets\Pixel Echoes-Skeleton pack\LICENSE.txt" />
     <None Include="Assets\ExternalAssets\JfranciPX-DarkFantasyMonstersDemo\License.txt" />
     <None Include="Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl" />
     <None Include="Assets\ExternalAssets\Gif-dungeon-pack-free_version\README.txt" />

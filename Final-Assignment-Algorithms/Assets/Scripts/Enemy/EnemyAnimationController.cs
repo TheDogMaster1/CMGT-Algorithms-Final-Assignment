@@ -1,3 +1,4 @@
+using CMGTSA.FSM;
 using UnityEngine;
 using static UnityEditor.Timeline.TimelinePlaybackControls;
 
@@ -23,6 +24,16 @@ public class EnemyAnimationController : MonoBehaviour
             animator.SetFloat("CurrentX", Mathf.Round(moveVector.x));
             animator.SetFloat("CurrentY", Mathf.Round(moveVector.y));
         }
+    }
+
+    public void OnAttack()
+    {
+        animator.SetBool("Attacking", true);
+    }
+
+    public void OnAttackFinish()
+    {
+        animator.SetBool("Attacking", false);
     }
 
     private void OnEnable()

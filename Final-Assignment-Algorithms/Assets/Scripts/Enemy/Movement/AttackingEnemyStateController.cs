@@ -1,14 +1,14 @@
 using CMGTSA.FSM;
 using UnityEngine;
 
-public class EnemyStateController : MonoBehaviour
+public class AttackingEnemyStateController : MonoBehaviour
 {
     [SerializeField]
     private Blackboard blackBoard;
 
     private AbstractEnemyMovingStrategy movingStrategy;
 
-    private BasicEnemyFSM enemyFSM;
+    private AttackingEnemyFSM enemyFSM;
     private void OnEnable()
     {
         movingStrategy = GetComponent<AbstractEnemyMovingStrategy>();
@@ -16,7 +16,7 @@ public class EnemyStateController : MonoBehaviour
 
         if (enemyFSM == null)
         {
-            enemyFSM = new BasicEnemyFSM(movingStrategy, ref blackBoard);
+            enemyFSM = new AttackingEnemyFSM(movingStrategy, ref blackBoard);
         }
 
         enemyFSM.Enter();
@@ -24,6 +24,6 @@ public class EnemyStateController : MonoBehaviour
 
     void Update()
     {
-        enemyFSM.Step();
+        enemyFSM.Step();            
     }
 }

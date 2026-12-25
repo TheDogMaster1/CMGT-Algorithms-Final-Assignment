@@ -22,8 +22,8 @@ public class PlayerController : MonoBehaviour
     private DamageData initialDamageData;
     private DamageData damageData;
 
-    public event Action<PlayerData, Enemy> onPlayerHit;
-    public event Action<PlayerData> onLevelUp;
+    public static event Action<PlayerData, Enemy> onPlayerHit;
+    public static event Action<PlayerData> onLevelUp;
 
     public static Action onInteract;
     public static Action onAttack;
