@@ -24,11 +24,12 @@ public class PlayerController : MonoBehaviour
 
     public static event Action<PlayerData, Enemy> onPlayerHit;
     public static event Action<PlayerData> onLevelUp;
+    public static event Action<PlayerData> onHeal;
 
     public static Action onInteract;
     public static Action onAttack;
     public static Action onGameOver;
-    public static Action<SwordItem, ArmorItem> sendEquipment;
+    public static Action<SwordItem, ArmorItem> getEquipment;
 
     private void Start()
     {
@@ -61,6 +62,35 @@ public class PlayerController : MonoBehaviour
         onPlayerHit?.Invoke(playerData, playerHitEvent.enemy);
     }
 
+    private void UseConsumableItem(ConsumableItem item)
+    {
+        if (playerData.currentHp == playerData.maxHp) return;
+        playerData.currentHp += item.Healing;
+        if (playerData.currentHp > playerData.maxHp)
+        {
+            playerData.currentHp = playerData.maxHp;
+        }
+        SingletonPlayerInventoryController.Instance.RemoveConsumableItem(item);
+        onHeal?.Invoke(playerData);
+    }
+
+    private void EquipItem(EquipmentItem item)
+    {
+        switch (item)
+        {
+            case SwordItem pSword:
+                SingletonPlayerInventoryController.Instance.AddEquipmentItem(sword);
+                sword = pSword;
+                SingletonPlayerInventoryController.Instance.RemoveEquipmentItem(sword);
+                break;
+            case ArmorItem pArmor:
+                SingletonPlayerInventoryController.Instance.AddEquipmentItem(armor);
+                armor = pArmor;
+                SingletonPlayerInventoryController.Instance.RemoveEquipmentItem(armor);
+                break;
+        }
+    }
+
     private void OnLevelUp(int level)
     {
         playerData.maxHp += 1;
@@ -87,7 +117,7 @@ public class PlayerController : MonoBehaviour
 
     public void GetEquipment()
     {
-        sendEquipment?.Invoke(sword, armor);
+        getEquipment?.Invoke(sword, armor);
     }
 
     private void StopInvulnerability()
@@ -100,6 +130,8 @@ public class PlayerController : MonoBehaviour
         EventBus<PlayerHitEvent>.OnEventPublished += GetHit;
         PlayerLevelController.onLevelUp += OnLevelUp;
         PlayerEquipmentPresenter.getEquipment += GetEquipment;
+        ItemInfoDisplayer.consumeItem += UseConsumableItem;
+        ItemInfoDisplayer.equipItem += EquipItem;
     }
 
     private void OnDisable()
@@ -107,5 +139,7 @@ public class PlayerController : MonoBehaviour
         EventBus<PlayerHitEvent>.OnEventPublished -= GetHit;
         PlayerLevelController.onLevelUp -= OnLevelUp;
         PlayerEquipmentPresenter.getEquipment -= GetEquipment;
+        ItemInfoDisplayer.consumeItem -= UseConsumableItem;
+        ItemInfoDisplayer.equipItem -= EquipItem;
     }
 }

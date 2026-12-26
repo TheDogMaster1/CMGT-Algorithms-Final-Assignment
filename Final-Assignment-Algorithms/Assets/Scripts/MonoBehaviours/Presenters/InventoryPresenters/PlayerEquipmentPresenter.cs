@@ -21,13 +21,13 @@ public class PlayerEquipmentPresenter : MonoBehaviour
 
     private void OnEnable()
     {
-        PlayerController.sendEquipment += PresentEquipment;
+        PlayerController.getEquipment += PresentEquipment;
         getEquipment?.Invoke();
     }
 
     private void OnDisable()
     {
-        PlayerController.sendEquipment -= PresentEquipment;
+        PlayerController.getEquipment -= PresentEquipment;
     }
 
     private void PresentEquipment(SwordItem currentSword, ArmorItem currentArmor)

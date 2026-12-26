@@ -24,6 +24,11 @@ public class PlayerVFXController : PlayerObserver
         levelUpParticles.Play();
     }
 
+    protected override void OnHeal(PlayerData playerData)
+    {
+        //should add some healing particles
+    }
+
     protected override void OnGameOver()
     {
         //maybe add a gameover animation

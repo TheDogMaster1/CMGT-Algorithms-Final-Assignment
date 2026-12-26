@@ -22,6 +22,12 @@ public class HPBarPresenter : PlayerObserver
         StartCoroutine(ChangeHPWhite(playerData));
     }
 
+    protected override void OnHeal(PlayerData playerData)
+    {
+        ChangeHPWhite(playerData);
+        ChangeHP(playerData);
+    }
+
     protected override void OnGameOver()
     {
         //nothing needed

@@ -44,6 +44,11 @@ public class PlayerMoveController : PlayerObserver
         //nothing needed;
     }
 
+    protected override void OnHeal(PlayerData playerData)
+    {
+        //nothing needed;
+    }
+
     protected override void OnGameOver()
     {
         movementSpeed = 0;

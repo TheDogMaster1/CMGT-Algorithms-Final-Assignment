@@ -6,6 +6,8 @@ public abstract class PlayerObserver : MonoBehaviour
 
     protected abstract void OnLevelUp(PlayerData playerData);
 
+    protected abstract void OnHeal(PlayerData playerData);
+
     protected abstract void OnGameOver();
 
     private void OnEnable()
@@ -13,6 +15,7 @@ public abstract class PlayerObserver : MonoBehaviour
         PlayerController.onPlayerHit += OnPlayerHit;
         PlayerController.onLevelUp += OnLevelUp;
         PlayerController.onGameOver += OnGameOver;
+        PlayerController.onHeal += OnHeal;
     }
 
     private void OnDisable()
@@ -20,5 +23,6 @@ public abstract class PlayerObserver : MonoBehaviour
         PlayerController.onPlayerHit -= OnPlayerHit;
         PlayerController.onLevelUp -= OnLevelUp;
         PlayerController.onGameOver -= OnGameOver;
+        PlayerController.onHeal -= OnHeal;
     }
 }

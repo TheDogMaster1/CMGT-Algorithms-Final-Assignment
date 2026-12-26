@@ -1,4 +1,6 @@
 using UnityEngine.UI;
+using UnityEngine;
+using TMPro;
 
 namespace CMGTSA.Inventory
 {
@@ -27,26 +29,10 @@ namespace CMGTSA.Inventory
             numberPresenter.gameObject.SetActive(true);
         }
 
-        public void DisplayItemInfo()
+        public void OpenItemInfoDisplay()
         {
-            //todo: display the item info by modifying ItemInfoDisplayer.itemInfo
-            ItemInfoDisplayer.itemInfo = "Name: " + currentItem.ItemName;
-            switch (currentItem)
-            {
-                case ConsumableItem consumableItem:
-                    if (consumableItem.Healing > 0) ItemInfoDisplayer.itemInfo += "\nHealing: " + consumableItem.Healing;
-                    break;
-                case SwordItem SwordItem:
-                    if (SwordItem.Attack > 0) ItemInfoDisplayer.itemInfo += "\nAttack: " + SwordItem.Attack;
-                    break;
-                case ArmorItem armorItem:
-                    if (armorItem.Defense > 0) ItemInfoDisplayer.itemInfo += "\nDefense: " + armorItem.Defense;
-                    break;
-            }
-        }
-        public void ClearItemInfo()
-        {
-            ItemInfoDisplayer.itemInfo = "";
+            displayInfo?.Invoke(currentItem);
+           
         }
     }
 }

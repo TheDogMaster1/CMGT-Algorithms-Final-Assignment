@@ -24,6 +24,26 @@ public class SingletonPlayerInventoryController : MonoBehaviour
         }
     }
 
+    public void AddConsumableItem(Item item)
+    {
+        consumableInventory.AddItem(item);
+    }
+
+    public void RemoveConsumableItem(Item item)
+    {
+        consumableInventory.RemoveItem(item);
+    }
+
+    public void AddEquipmentItem(Item item)
+    {
+        equipmentInventory.AddItem(item);
+    }
+
+    public void RemoveEquipmentItem(Item item)
+    {
+        equipmentInventory.RemoveItem(item);
+    }
+
     private void OnEnable()
     {
         if (consumableInventory == null)
