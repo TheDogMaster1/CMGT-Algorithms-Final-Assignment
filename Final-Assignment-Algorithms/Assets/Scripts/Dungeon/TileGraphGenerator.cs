@@ -76,7 +76,7 @@ public class TileGraphGenerator : DungeonSettings
         tileGraph.ClearGraph();
         _tileMap = tileMapGenerator.GetTileMap();
         Vector2 roomCenter = dGen.GetDoors()[0].center;
-        Vector3 startNode = new Vector3(roomCenter.x, roomCenter.y + 1, 0);
+        Vector3 startNode = new Vector3(roomCenter.x + .5f, roomCenter.y + .5f, 0);
 
         Queue<Vector3> queue = new();
         queue.Enqueue(startNode);

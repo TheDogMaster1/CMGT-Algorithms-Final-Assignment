@@ -33,11 +33,10 @@ public class EnemySpawnerGenerator : DungeonSettings
         var doneRoomList = dungeonGenerator.GetDoneRooms();
         var roomList = graph.ReturnGraphOrderedByBFS(doneRoomList);
         int currentTier = 1;
-        Debug.Log("Spawning squares");
         for (int i = 0; i < roomList.Count; i++)
         {
             if (i == 0 || i == roomList.Count - 1) continue;
-                Debug.Log($"i = {i}\nnext tier should be at {roomList.Count / enemyTiers.Length * currentTier}");
+                //Debug.Log($"i = {i}\nnext tier should be at {roomList.Count / enemyTiers.Length * currentTier}");
             if (currentTier != enemyTiers.Length && i == roomList.Count / enemyTiers.Length * currentTier)
             {
                 currentTier++;

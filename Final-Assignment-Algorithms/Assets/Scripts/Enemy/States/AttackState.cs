@@ -10,7 +10,6 @@ namespace CMGTSA.FSM
     {
         private Transform transform;
         private Transform target;
-        public static Action onAttack;
         private float attackStartTime;
 
         public AttackState(Transform pTarget, Blackboard pBlackboard)
@@ -24,15 +23,15 @@ namespace CMGTSA.FSM
         {
             base.Enter();
             attackStartTime = Time.time;
-            //onAttack?.Invoke();
-            blackboard.enemyAnimator.OnAttack();
+            blackboard.animationController.OnAttack();
+            //blackboard.attackHitBox.enabled = true;
             Debug.Log(transform.gameObject.name + " is attacking " + target.gameObject.name);
         }
 
         public override void Exit()
         {
             base.Exit();
-            blackboard.enemyAnimator.OnAttackFinish();
+            //blackboard.attackHitBox.enabled = false;
         }
 
         public bool FinishedAttacking()

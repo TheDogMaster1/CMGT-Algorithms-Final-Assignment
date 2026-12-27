@@ -237,6 +237,8 @@ GameObject:
   - component: {fileID: 2325417073477932179}
   - component: {fileID: 8922728211291759165}
   - component: {fileID: 1836170753349640034}
+  - component: {fileID: 3868869171622058573}
+  - component: {fileID: 3790625447257515023}
   m_Layer: 0
   m_Name: EnemyCanvas
   m_TagString: Untagged
@@ -327,6 +329,36 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
+--- !u!114 &3868869171622058573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090173343621008281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6dd17ee4a3a7aef4db39c2830c38f47d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyController: {fileID: 6139951501881462123}
+  hpBar: {fileID: 2884784135927415640}
+  hpBarWhite: {fileID: 5436059029941545811}
+  hpBarWhiteDecreaseSpeed: 1
+--- !u!114 &3790625447257515023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2090173343621008281}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 294e81177bb429141a1fca0b6e78af52, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyController: {fileID: 6139951501881462123}
+  hpText: {fileID: 6168338259007990632}
 --- !u!1 &2346273292969914555
 GameObject:
   m_ObjectHideFlags: 0
@@ -504,6 +536,72 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 2, y: 0.4}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!1 &5033658730060968789
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7820904081747671218}
+  - component: {fileID: 5913420008407148646}
+  - component: {fileID: 7463512807676829810}
+  m_Layer: 0
+  m_Name: EnemyInventoryController
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7820904081747671218
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033658730060968789}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -10.960001, y: -1.71, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6433362523277998113}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &5913420008407148646
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033658730060968789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 29b5f0561d2fb4572b787e98fd522e1b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  itemDatas: []
+  items: []
+  itemSortingStrategies: []
+  strategyIndex: 0
+  references:
+    version: 2
+    RefIds: []
+--- !u!114 &7463512807676829810
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5033658730060968789}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a64fa42a0fcc8b419172e863d178998, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  inventory: {fileID: 5913420008407148646}
+  itemObjectPrefab: {fileID: 2970045128576355653, guid: 23d31d253dce04249a2fe96d679bd8d3, type: 3}
 --- !u!1 &5564291945012026638
 GameObject:
   m_ObjectHideFlags: 0
@@ -514,16 +612,14 @@ GameObject:
   m_Component:
   - component: {fileID: 6433362523277998113}
   - component: {fileID: 2939789309768497399}
+  - component: {fileID: 8904483351514931540}
   - component: {fileID: 6139951501881462123}
   - component: {fileID: 4940980947357683730}
   - component: {fileID: 5375926041806463430}
   - component: {fileID: 1691856310129541409}
   - component: {fileID: 7163018695272239805}
-  - component: {fileID: 4658307205117334331}
-  - component: {fileID: 5034835322937937136}
   - component: {fileID: 3711451649966669537}
-  - component: {fileID: 68769104989997652}
-  - component: {fileID: 2462081214339385361}
+  - component: {fileID: 921549971315095736}
   m_Layer: 0
   m_Name: Slime
   m_TagString: Enemy
@@ -546,6 +642,7 @@ Transform:
   m_Children:
   - {fileID: 3630129225668091752}
   - {fileID: 5753933647671817919}
+  - {fileID: 7820904081747671218}
   - {fileID: 6006229370213738527}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -576,6 +673,28 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
+--- !u!95 &8904483351514931540
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5564291945012026638}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 3405a7bc1cb2b92448f2a82a4a0cb9bc, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &6139951501881462123
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -602,7 +721,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyController: {fileID: 6139951501881462123}
-  dropper: {fileID: 5034835322937937136}
+  dropper: {fileID: 7463512807676829810}
 --- !u!114 &5375926041806463430
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -642,47 +761,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   targetPosition: {x: 0, y: 0, z: 0}
   stateOwnerTransform: {fileID: 6433362523277998113}
+  animationController: {fileID: 921549971315095736}
+  rigidBody: {fileID: 0}
+  attackHitBox: {fileID: 0}
+  testlog: 0
   attackInterval: 0.5
-  distanceThreshold: 0.05
+  distanceThreshold: 0.1
   target: {fileID: 0}
   SpawnPoint: {x: 0, y: 0, z: 0}
   waitingTime: 1
   attackRange: 1
   chaseRange: 5
-  drawChaseRange: 0
---- !u!114 &4658307205117334331
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5564291945012026638}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 29b5f0561d2fb4572b787e98fd522e1b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  itemDatas: []
-  items: []
-  itemSortingStrategies: []
-  strategyIndex: 0
-  references:
-    version: 2
-    RefIds: []
---- !u!114 &5034835322937937136
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5564291945012026638}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9a64fa42a0fcc8b419172e863d178998, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  inventory: {fileID: 4658307205117334331}
-  itemObjectPrefab: {fileID: 2970045128576355653, guid: 23d31d253dce04249a2fe96d679bd8d3, type: 3}
+  debugDraw: 0
 --- !u!114 &3711451649966669537
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -701,7 +791,7 @@ MonoBehaviour:
   path: []
   posUpdateFrequency: 0.5
   kbForce: 20
---- !u!114 &68769104989997652
+--- !u!114 &921549971315095736
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -710,27 +800,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 5564291945012026638}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6dd17ee4a3a7aef4db39c2830c38f47d, type: 3}
+  m_Script: {fileID: 11500000, guid: 0bc894605aa051d45bff6bd926ca942b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  enemyController: {fileID: 6139951501881462123}
-  hpBar: {fileID: 2884784135927415640}
-  hpBarWhite: {fileID: 5436059029941545811}
-  hpBarWhiteDecreaseSpeed: 1
---- !u!114 &2462081214339385361
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5564291945012026638}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 294e81177bb429141a1fca0b6e78af52, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  enemyController: {fileID: 6139951501881462123}
-  hpText: {fileID: 6168338259007990632}
 --- !u!1 &5614742747359370722
 GameObject:
   m_ObjectHideFlags: 0
@@ -816,12 +888,10 @@ GameObject:
   m_Component:
   - component: {fileID: 3630129225668091752}
   - component: {fileID: 6162470564116146842}
-  - component: {fileID: 4926658062524602395}
-  - component: {fileID: 4368018834612197775}
   - component: {fileID: 559595447247106186}
   - component: {fileID: 5603885784787266117}
   m_Layer: 0
-  m_Name: SlimeSprite
+  m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -897,40 +967,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!95 &4926658062524602395
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7134768082365103990}
-  m_Enabled: 1
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 3405a7bc1cb2b92448f2a82a4a0cb9bc, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
---- !u!114 &4368018834612197775
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7134768082365103990}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0bc894605aa051d45bff6bd926ca942b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!114 &559595447247106186
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -972,7 +1008,7 @@ GameObject:
   - component: {fileID: 5753933647671817919}
   - component: {fileID: 3487629127625584993}
   m_Layer: 0
-  m_Name: SlimeHitBox
+  m_Name: HitBox
   m_TagString: Enemy
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

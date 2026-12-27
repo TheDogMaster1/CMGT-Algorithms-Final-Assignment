@@ -36,8 +36,8 @@ namespace CMGTSA.FSM
             chaseState.transitions.Add(new Transition(ChaseTargetLost, idleState));
             chaseState.transitions.Add(new Transition(AttackTargetFound, attackState));
 
-            attackState.transitions.Add(new Transition(attackState.FinishedAttacking, attackState));
-            attackState.transitions.Add(new Transition(AttackTargetLost, chaseState));
+            attackState.transitions.Add(new Transition(() => attackState.FinishedAttacking() && AttackTargetLost(), chaseState));
+            attackState.transitions.Add(new Transition(() => attackState.FinishedAttacking() && !AttackTargetLost(), attackState));
 
             patrolMoveState.onEnter += SetNextSeekPosition;
         }

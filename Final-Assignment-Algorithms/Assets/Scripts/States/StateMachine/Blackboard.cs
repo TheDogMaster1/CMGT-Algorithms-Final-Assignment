@@ -10,7 +10,12 @@ namespace CMGTSA.FSM
     {
         public Vector3 targetPosition;           // Target position for alignment or movement
         public Transform stateOwnerTransform;    // The transform of the FSM owner
-        public EnemyAnimationController enemyAnimator;
+        public EnemyAnimationController animationController; // The FSM owner's animationController
+        public Rigidbody2D rigidBody; // The FSM owner's rigidbody
+        public BoxCollider2D attackHitBox; // the FSM owner's attackHitBox
+
+        // Only getting a debug log from specific enemies
+        public bool testlog = false;
         public float attackInterval = 0.5f;      // Time between attacks
         public float distanceThreshold = 0.2f;   // Distance tolerance for reaching a destination
 
@@ -30,7 +35,7 @@ namespace CMGTSA.FSM
         public float chaseRange = 2.5f;
 
         [SerializeField]
-        private bool drawChaseRange = false;
+        private bool debugDraw = false;
 
         private void Awake()
         {
@@ -52,7 +57,7 @@ namespace CMGTSA.FSM
 
         private void OnDrawGizmos()
         {
-            if (!drawChaseRange) return;
+            if (!debugDraw) return;
             Gizmos.color = Color.green;
             Gizmos.DrawSphere(targetPosition, .1f);
             Gizmos.DrawWireSphere(stateOwnerTransform.position, chaseRange);

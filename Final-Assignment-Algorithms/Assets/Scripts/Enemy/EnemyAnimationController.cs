@@ -9,7 +9,7 @@ public class EnemyAnimationController : MonoBehaviour
     void Awake()
     {
         animator = GetComponent<Animator>();
-        strategy = GetComponentInParent<AbstractEnemyMovingStrategy>();
+        strategy = GetComponent<AbstractEnemyMovingStrategy>();
     }
 
     private void OnMove(Vector2 moveVector)
@@ -28,12 +28,7 @@ public class EnemyAnimationController : MonoBehaviour
 
     public void OnAttack()
     {
-        animator.SetBool("Attacking", true);
-    }
-
-    public void OnAttackFinish()
-    {
-        animator.SetBool("Attacking", false);
+        animator.Play("Attacking");
     }
 
     private void OnEnable()

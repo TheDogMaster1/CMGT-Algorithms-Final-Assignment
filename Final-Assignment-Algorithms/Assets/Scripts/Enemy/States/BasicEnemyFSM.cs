@@ -39,6 +39,7 @@ namespace CMGTSA.FSM
         {
             base.Enter();
             currentState = idleState;
+            if (blackboard.testlog) Debug.Log("Entering new state");
             currentState.Enter();
         }
 

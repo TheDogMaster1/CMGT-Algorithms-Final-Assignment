@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3289319693860129161}
   - component: {fileID: 5064185610186052420}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: walls_floor_48
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -96,7 +96,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 190167552628903446}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: 11_Wall
   m_TagString: Untagged
   m_Icon: {fileID: 0}

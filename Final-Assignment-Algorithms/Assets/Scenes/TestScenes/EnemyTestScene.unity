@@ -197,7 +197,7 @@ MonoBehaviour:
         m_CallState: 2
   autoContinue: 1
   waitType: 0
-  secondsToWait: 0.1
+  secondsToWait: 1
   player: {fileID: 1834909212}
   draw: 0
   fourDirections: 1
@@ -613,6 +613,18 @@ PrefabInstance:
       propertyPath: healthText
       value: 
       objectReference: {fileID: 1727778608}
+    - target: {fileID: 2329624698986878630, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 2625884614297415964, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: playerData.maxHp
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 3586185786541049710, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
+      propertyPath: m_ExcludeLayers.m_Bits
+      value: 72
+      objectReference: {fileID: 0}
     - target: {fileID: 4778179770061875216, guid: 5e5b27e60f85b694992fb42a707936e1, type: 3}
       propertyPath: m_Name
       value: Player
