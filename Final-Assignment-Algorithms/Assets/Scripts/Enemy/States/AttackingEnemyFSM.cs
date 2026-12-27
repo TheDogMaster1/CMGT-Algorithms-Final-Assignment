@@ -23,7 +23,7 @@ namespace CMGTSA.FSM
             blackboard = pBlackBoard;
 
             patrolMoveState = new PathFindMoveToState(movingStrategy, blackboard);
-            chaseState = new PathFindMoveToState(movingStrategy, blackboard, true);
+            chaseState = new PathFindMoveToState(movingStrategy, blackboard, true, true);
             idleState = new IdleState(blackboard);
             attackState = new AttackState(blackboard.target, blackboard);
 

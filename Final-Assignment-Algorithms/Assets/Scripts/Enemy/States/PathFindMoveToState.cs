@@ -11,11 +11,12 @@ namespace CMGTSA.FSM
         private Vector2 initHBSize;
 
         private AbstractEnemyMovingStrategy movingStrategy;
-        public PathFindMoveToState(AbstractEnemyMovingStrategy pMovingStrategy,  Blackboard pBlackboard, bool pFollowMovingTarget = false, bool hasWeapon = false)
+        public PathFindMoveToState(AbstractEnemyMovingStrategy pMovingStrategy,  Blackboard pBlackboard, bool pFollowMovingTarget = false, bool pHasWeapon = false)
         {
             movingStrategy = pMovingStrategy;
             blackboard = pBlackboard;
             followMovingTarget = pFollowMovingTarget;
+            hasWeapon = pHasWeapon;
             if (pBlackboard.attackHitBox != null)
             {
                 initHBOffset = pBlackboard.attackHitBox.offset;
@@ -54,7 +55,7 @@ namespace CMGTSA.FSM
         public override void Step()
         {
             base.Step();
-            if (blackboard.rigidBody == null || blackboard.attackHitBox == null || !hasWeapon) return;
+            if (blackboard.rigidBody == null || blackboard.attackHitBox == null || !followMovingTarget || !hasWeapon) return;
             Vector3 moveVector = blackboard.rigidBody.linearVelocity.normalized;
             float linVelocityDot = Vector2.Dot(moveVector, Vector2.up);
             if (linVelocityDot > 0.5f) SetAttackHitBox(initHBOffset, initHBSize); //up
