@@ -58,7 +58,6 @@ namespace CMGTSA.FSM
             return Vector3.Distance(transform.position, target.position) <= blackboard.chaseRange;
         }
 
-        // Returns true if the player is too far to chase or is hidden.
         private bool ChaseTargetLost()
         {
             return Vector3.Distance(transform.position, target.position) > blackboard.chaseRange;

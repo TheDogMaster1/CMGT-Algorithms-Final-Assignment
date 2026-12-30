@@ -19,23 +19,22 @@ namespace CMGTSA.FSM
         public float attackInterval = 0.5f;      // Time between attacks
         public float distanceThreshold = 0.2f;   // Distance tolerance for reaching a destination
 
-        // The target Transform that the dog may chase or attack
+        // The target Transform that the enemy may chase or attack
         public Transform target;
-
-        [SerializeField]
-        private Vector3 SpawnPoint;
 
         // Current wait time at a waypoint
         public float waitingTime;
 
-        // Distance within which the dog can attack
+        // Distance within which the enemy can attack
         public float attackRange = 1f;
 
-        // Distance within which the dog will start chasing the target
+        // Distance within which the enemy will start chasing the target
         public float chaseRange = 2.5f;
 
         [SerializeField]
         private bool debugDraw = false;
+
+        private Vector3 SpawnPoint;
 
         private void Awake()
         {
