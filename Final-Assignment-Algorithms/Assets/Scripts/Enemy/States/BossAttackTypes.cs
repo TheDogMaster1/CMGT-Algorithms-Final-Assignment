@@ -1,1 +1,1 @@
-public enum BossAttackTypes { basic, AoE }
+public enum BossAttackTypes { basic, AoE, projectile }

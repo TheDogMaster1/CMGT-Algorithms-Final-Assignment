@@ -8,7 +8,7 @@ namespace CMGTSA.FSM
         private PathFindMoveToState patrolMoveState;
         private PathFindMoveToState chaseState;
         private IdleState idleState;
-        private List<AbstractBossAttackState> attackStates;
+        private List<AbstractBossFSM> attackFSMs;
         private BossBlackBoard bossBlackboard;
 
         private AbstractEnemyMovingStrategy movingStrategy;
@@ -36,7 +36,16 @@ namespace CMGTSA.FSM
                 switch (bossAttacks[i])
                 {
                     case BossAttackTypes.AoE:
-                        BossAoEAttackState aoEAttackState = new BossAoEAttackState(bossBlackboard, target, enemy);
+                        AoEAttackFSM aoEAttackFSM = new AoEAttackFSM(bossBlackboard, movingStrategy, enemy);
+                        attackFSMs.Add(aoEAttackFSM);
+                        //if (i < bossAttacks.Count - 1)
+                        //{
+                        //    attackFSMs[i].transitions.Add(new Transition(attackFSMs[i].IdleStateExit, attackFSMs[i + 1]));
+                        //}
+                        //else
+                        //{
+                        //    attackFSMs[i].transitions.Add(new Transition(attackFSMs[i].IdleStateExit, attackFSMs[0]));
+                        //}
                         break;
                 }
             }

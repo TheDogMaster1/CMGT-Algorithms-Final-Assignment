@@ -11,5 +11,11 @@ namespace CMGTSA.FSM {
 
         //AoEAttack Duration
         public float aoEAttackDuration;
+
+        public GameObject projectilePrefab;
+
+        public float projectileAttackTime;
+
+        public float projectileSpeed;
     }
 }

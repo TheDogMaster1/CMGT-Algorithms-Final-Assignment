@@ -3,16 +3,18 @@ using UnityEngine;
 
 namespace CMGTSA.FSM
 {
-    public class BossAoEAttackState : AbstractBossAttackState
+    public class AoEAttackState : AbstractBossAttackState
     {
         private Transform transform;
         private Transform target;
+
         private Enemy enemy;
         private float attackStartTime;
         private bool attacked = false;
+
         public static Action onAoEAttackStart;
         public static Action<Enemy> onAttackSucces;
-        public BossAoEAttackState(BossBlackBoard pBlackBoard, Transform pTarget, Enemy pEnemy) 
+        public AoEAttackState(BossBlackBoard pBlackBoard, Transform pTarget, Enemy pEnemy) 
         { 
             bossBlackboard = pBlackBoard;
             transform = pBlackBoard.stateOwnerTransform;
@@ -24,6 +26,7 @@ namespace CMGTSA.FSM
         {
             base.Enter();
             attackStartTime = Time.time;
+            attacked = false;
             onAoEAttackStart?.Invoke();
         }
 
@@ -39,14 +42,7 @@ namespace CMGTSA.FSM
                 attacked = true;
             }
         }
-
-        public override void Exit()
-        {
-            base.Exit();
-            attacked = false;
-        }
-
-        public bool FinishedAttackign()
+        public bool FinishedAttacking()
         {
             return Time.time > attackStartTime + bossBlackboard.aoEAttackDuration;
         }

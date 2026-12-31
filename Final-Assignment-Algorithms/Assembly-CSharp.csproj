@@ -102,6 +102,7 @@
     <Compile Include="Assets\Scripts\States\StateMachine\FSM.cs" />
     <Compile Include="Assets\Scripts\Dungeon\Graph.cs" />
     <Compile Include="Assets\Scripts\Enemy\States\BossEnemyFSM.cs" />
+    <Compile Include="Assets\Scripts\Enemy\States\AoEAttackFSM.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ModelViewItemPresenter.cs" />
     <Compile Include="Assets\Scripts\Player\PlayerAttackController.cs" />
     <Compile Include="Assets\Scripts\Player\Presenters\ScreenGameOverPresenter.cs" />
@@ -116,6 +117,7 @@
     <Compile Include="Assets\Scripts\Enemy\States\AttackingEnemyFSM.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\2DScene\Chest.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\TMPNumberPresenter.cs" />
+    <Compile Include="Assets\Scripts\Enemy\States\AoEAttackState.cs" />
     <Compile Include="Assets\Scripts\Enemy\Presenters\BarEnemyHealthPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\3DScene\ItemInfoDisplayer.cs" />
     <Compile Include="Assets\Scripts\Dungeon\NavMeshBaker.cs" />
@@ -128,6 +130,7 @@
     <Compile Include="Assets\Scripts\Player\AttackAnimationBehaviour.cs" />
     <Compile Include="Assets\Scripts\Enemy\EnemyItemDropper.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\HighestAttackSortingStrategy.cs" />
+    <Compile Include="Assets\Scripts\States\StateMachine\AbstractBossAttackState.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\Inventory.cs" />
     <Compile Include="Assets\Scripts\Player\MouseClickController.cs" />
     <Compile Include="Assets\Scripts\Player\Presenters\AbstractCurrentLevelPresenter.cs" />
@@ -141,7 +144,7 @@
     <Compile Include="Assets\Scripts\Enemy\States\AttackState.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\FollowPlayerEnemyMoveStrategy.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestObject.cs" />
-    <Compile Include="Assets\Scripts\Enemy\States\AbstractBossAttackState.cs" />
+    <Compile Include="Assets\Scripts\States\StateMachine\AbstractBossFSM.cs" />
     <Compile Include="Assets\Scripts\Dungeon\TileGraphGenerator.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonGenerator.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\OldestItemSortingStrategy.cs" />
@@ -154,6 +157,7 @@
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyDieController.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\Presenters\AbstractQuestPresenter.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\ItemSortingStrategy.cs" />
+    <Compile Include="Assets\Scripts\Enemy\Projectile.cs" />
     <Compile Include="Assets\Scripts\Dungeon\DungeonAddAssets.cs" />
     <Compile Include="Assets\Scripts\Inventory\Items\ItemObject.cs" />
     <Compile Include="Assets\Scripts\Enemy\Movement\AbstractEnemyMovingStrategy.cs" />
@@ -161,6 +165,7 @@
     <Compile Include="Assets\Scripts\Enemy\Observer\EnemyObserver.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Presenters\ItemPresenters\ItemPresenter.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestScriptableObject\QuestObjective.cs" />
+    <Compile Include="Assets\Scripts\Enemy\States\ProjectileAttackState.cs" />
     <Compile Include="Assets\Scripts\Util\TestSwitchScene.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Transition.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\Models\InventoryType.cs" />
@@ -176,8 +181,8 @@
     <Compile Include="Assets\Scripts\Dungeon\PathFindingAlgorithms\AbstractPathFinderAlgorithm.cs" />
     <Compile Include="Assets\Scripts\Player\Presenters\HPBarPresenter.cs" />
     <Compile Include="Assets\Scripts\States\StateMachine\Blackboard.cs" />
-    <Compile Include="Assets\Scripts\Enemy\States\BossAoEAttackState.cs" />
     <Compile Include="Assets\Scripts\Util\EventBus.cs" />
+    <Compile Include="Assets\Scripts\Util\TestProjectileSpawner.cs" />
     <Compile Include="Assets\Scripts\MonoBehaviours\SortingStrategies\HighestHealingSortingStrategy.cs" />
     <Compile Include="Assets\Scripts\QuestSystem\QuestController.cs" />
     <Compile Include="Assets\Scripts\Dungeon\MarchingSquareSpawner.cs" />
