@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5e6fedc2472449cead18ef23b5cb30d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Library:
+  - m_Name: Flying
+    m_Hash: 228098037
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Flying0
+      m_Hash: 960577997
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -1868899701, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying1
+      m_Hash: 239497563
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -1821749366, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying2
+      m_Hash: 391061729
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 1989565392, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying3
+      m_Hash: 541593719
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 283463245, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying4
+      m_Hash: 1043105236
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -1803837252, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying5
+      m_Hash: 153859394
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 1389130975, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying6
+      m_Hash: 270722296
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 1279630134, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying7
+      m_Hash: 656790638
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 931483436, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying8
+      m_Hash: 932891135
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -1978043084, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Flying9
+      m_Hash: 10353001
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -716062735, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 10
+  - m_Name: Hit
+    m_Hash: 580870305
+    m_CategoryList: []
+    m_OverrideEntries:
+    - m_Name: Hit0
+      m_Hash: 359191359
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -1906689906, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Hit1
+      m_Hash: 577758121
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 2030848576, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Hit2
+      m_Hash: 996586003
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -329607941, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Hit3
+      m_Hash: 207716997
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 743431550, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Hit4
+      m_Hash: 302323494
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: 2037579920, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    - m_Name: Hit5
+      m_Hash: 620898224
+      m_Sprite: {fileID: 0}
+      m_FromMain: 1
+      m_SpriteOverride: {fileID: -75980377, guid: 07056c4fe0378f14194ec8611d4f6e90, type: 3}
+    m_FromMain: 1
+    m_EntryOverrideCount: 6
+  m_PrimaryLibraryGUID: 6b023a43bf2d48d4080cc14130eebec9
+  m_ModificationHash: 639344204160426093
+  m_Version: 1

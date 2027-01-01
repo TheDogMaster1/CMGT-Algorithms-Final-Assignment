@@ -28,11 +28,11 @@ public class PlayerMoveController : PlayerObserver
         moveVector = context.ReadValue<Vector2>();
     }
 
-    protected override void OnPlayerHit(PlayerData playerData, Enemy enemy)
+    protected override void OnPlayerHit(PlayerData playerData, Vector3 hitPos, int damage)
     {
-        if (enemy == null) return;
+        if (hitPos == Vector3.zero) return;
         inKnockBack = true;
-        Vector2 kbVector = (transform.position - enemy.EnemyPos.position).normalized;
+        Vector2 kbVector = (transform.position - hitPos).normalized;
         kbVector.x = Mathf.Round(kbVector.x);
         kbVector.y = Mathf.Round(kbVector.y);
         rb.AddForce(kbVector.normalized * kbForce, ForceMode2D.Impulse);

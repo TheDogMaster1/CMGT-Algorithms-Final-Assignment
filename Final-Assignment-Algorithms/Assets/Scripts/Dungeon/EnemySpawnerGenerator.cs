@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using Unity.Mathematics;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
@@ -8,6 +9,8 @@ public class EnemySpawnerGenerator : DungeonSettings
 {
     [SerializeField]
     private EnemyTier[] enemyTiers;
+    [SerializeField]
+    private GameObject bossSpawnerPrefab;
     private DungeonGenerator dungeonGenerator;
     private DungeonGraphController graphController;
     private void Awake()
@@ -32,10 +35,24 @@ public class EnemySpawnerGenerator : DungeonSettings
         var graph = graphController.GetRoomGraph();
         var doneRoomList = dungeonGenerator.GetDoneRooms();
         var roomList = graph.ReturnGraphOrderedByBFS(doneRoomList);
+        var lastDoor = graph.ReturnAdjacents(roomList[^1]);
         int currentTier = 1;
         for (int i = 0; i < roomList.Count; i++)
         {
-            if (i == 0 || i == roomList.Count - 1) continue;
+            if (i == 0) continue;
+            if (i == roomList.Count - 1)
+            {
+                BossSpawner bossSpawner = Instantiate(bossSpawnerPrefab, roomList[i].center, quaternion.identity).GetComponent<BossSpawner>();
+                if (lastDoor[0].size.x == 1)
+                {
+                    bossSpawner.SetSpawnHitBox(new Vector2(roomList[i].size.x - 5, roomList[i].size.y));
+                }
+                else
+                {
+                    bossSpawner.SetSpawnHitBox(new Vector2(roomList[i].size.x, roomList[i].size.y - 5));
+                }
+                continue;
+            }
                 //Debug.Log($"i = {i}\nnext tier should be at {roomList.Count / enemyTiers.Length * currentTier}");
             if (currentTier != enemyTiers.Length && i == roomList.Count / enemyTiers.Length * currentTier)
             {

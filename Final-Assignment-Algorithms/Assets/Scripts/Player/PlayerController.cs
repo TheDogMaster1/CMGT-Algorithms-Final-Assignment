@@ -22,7 +22,7 @@ public class PlayerController : MonoBehaviour
     private DamageData initialDamageData;
     private DamageData damageData;
 
-    public static event Action<PlayerData, Enemy> onPlayerHit;
+    public static event Action<PlayerData, Vector3, int> onPlayerHit;
     public static event Action<PlayerData> onLevelUp;
     public static event Action<PlayerData> onHeal;
 
@@ -45,7 +45,7 @@ public class PlayerController : MonoBehaviour
     {
         if (!playerData.invulnerable)
         {
-            int damageTaken = (playerHitEvent.enemy.DamageData.damage - armor.Defense);
+            int damageTaken = (playerHitEvent.damage - armor.Defense);
             if (damageTaken < 0)
             {
                 damageTaken = 0;
@@ -59,7 +59,7 @@ public class PlayerController : MonoBehaviour
             playerData.invulnerable = true;
             Invoke(nameof(StopInvulnerability), playerData.invulnerabilityTime);
         }
-        onPlayerHit?.Invoke(playerData, playerHitEvent.enemy);
+        onPlayerHit?.Invoke(playerData, playerHitEvent.hitPos, playerHitEvent.damage);
     }
 
     private void UseConsumableItem(ConsumableItem item)

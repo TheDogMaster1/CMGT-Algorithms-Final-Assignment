@@ -10,11 +10,21 @@ public class TestProjectileSpawner : MonoBehaviour
     private Vector3 spawnPoint;
     [SerializeField]
     private float speed;
+    //private GameObject spawnedProjectile;
 
     public void SpawnProjectile()
     {
-        GameObject spawnedProjectile = GameObject.Instantiate(projectilePrefab, spawnPoint, Quaternion.identity);
+        var spawnedProjectile = GameObject.Instantiate(projectilePrefab, spawnPoint, Quaternion.identity);
         Projectile projectile = spawnedProjectile.GetComponent<Projectile>();
-        projectile.Init(target, speed, 0);
+        projectile.Init(target, 0);
+    }
+
+    private void Update()
+    {
+        //if (spawnedProjectile == null)
+        //{
+        //    Debug.Log("either not spawned or it is destroyed");
+        //}
+        //SpawnProjectile();
     }
 }

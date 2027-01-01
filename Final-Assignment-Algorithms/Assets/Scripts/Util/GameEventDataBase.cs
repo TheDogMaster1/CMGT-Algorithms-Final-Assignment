@@ -1,11 +1,15 @@
+using UnityEngine;
+
 public class PlayerHitEvent : EventData
 {
-    public Enemy enemy;
+    public Vector3 hitPos;
+    public int damage;
 
-    public PlayerHitEvent(Enemy pEnemy)
+    public PlayerHitEvent(Vector3 pHitPos, int pDamage)
     {
         name = "PlayerHitEvent";
-        enemy = pEnemy;
+        hitPos = pHitPos;
+        damage = pDamage;
     }
 }
 

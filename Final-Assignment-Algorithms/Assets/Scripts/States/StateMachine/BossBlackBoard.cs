@@ -1,7 +1,7 @@
 using UnityEngine;
 
 namespace CMGTSA.FSM {
-    public class BossBlackBoard : Blackboard
+    public class BossBlackboard : Blackboard
     {
         //distance within the Boss can hurt the player
         public float aoEAttackDistance;
@@ -9,13 +9,13 @@ namespace CMGTSA.FSM {
         //the time when the actual attack happens in the animation.
         public float aoEAttackTime;
 
-        //AoEAttack Duration
-        public float aoEAttackDuration;
+        //duration of the attack animation
+        public float aoEAnimationDuration;
 
         public GameObject projectilePrefab;
 
         public float projectileAttackTime;
 
-        public float projectileSpeed;
+        public float projectileAnimationDuration;
     }
 }

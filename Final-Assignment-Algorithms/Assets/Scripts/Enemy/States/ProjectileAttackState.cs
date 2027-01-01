@@ -15,7 +15,7 @@ namespace CMGTSA.FSM
 
         private float attackStartTime;
 
-        public ProjectileAttackState(BossBlackBoard pBlackboard, Transform pTarget, Enemy pEnemy)
+        public ProjectileAttackState(BossBlackboard pBlackboard, Transform pTarget, Enemy pEnemy)
         {
             bossBlackboard = pBlackboard;
             projectilePrefab = pBlackboard.projectilePrefab;
@@ -29,6 +29,7 @@ namespace CMGTSA.FSM
             base.Enter();
             attackStartTime = Time.time;
             attacked = false;
+            onAttackStart?.Invoke("LaunchProjectile");
         }
 
         public override void Step()
@@ -38,15 +39,14 @@ namespace CMGTSA.FSM
             {
                 spawnedprojectilePrefab = GameObject.Instantiate(projectilePrefab, transform.position, Quaternion.identity);
                 Projectile projectile = spawnedprojectilePrefab.GetComponent<Projectile>();
-                projectile.Init(target, bossBlackboard.projectileSpeed, enemy.DamageData.damage);
+                projectile.Init(target, enemy.DamageData.damage);
                 attacked = true;
             }
         }
 
-
-        public bool AttackFinished()
+        public bool FinishedAttacking()
         {
-            return spawnedprojectilePrefab == null;
+            return attacked && Time.time > attackStartTime + bossBlackboard.projectileAnimationDuration;
         }
     }
 }

@@ -28,6 +28,9 @@ public class EnemyController : MonoBehaviour
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Player") && !collision.gameObject.CompareTag("PlayerAttack")) EventBus<PlayerHitEvent>.Publish(new PlayerHitEvent(enemy));
+        if (collision.gameObject.CompareTag("Player") && !collision.gameObject.CompareTag("PlayerAttack"))
+        {
+            EventBus<PlayerHitEvent>.Publish(new PlayerHitEvent(enemy.EnemyPos.position, enemy.DamageData.damage));
+        }
     }
 }

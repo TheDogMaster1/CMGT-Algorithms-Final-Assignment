@@ -4,15 +4,15 @@ using static UnityEditor.Timeline.TimelinePlaybackControls;
 
 public class EnemyAnimationController : MonoBehaviour
 {
-    private AbstractEnemyMovingStrategy strategy;
-    private Animator animator;
+    protected AbstractEnemyMovingStrategy strategy;
+    protected Animator animator;
     void Awake()
     {
         animator = GetComponent<Animator>();
         strategy = GetComponent<AbstractEnemyMovingStrategy>();
     }
 
-    private void OnMove(Vector2 moveVector)
+    protected void OnMove(Vector2 moveVector)
     {
         if (moveVector.magnitude == 0)
         {

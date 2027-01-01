@@ -2,7 +2,7 @@ using UnityEngine;
 
 public abstract class PlayerObserver : MonoBehaviour
 {
-    protected abstract void OnPlayerHit(PlayerData playerData, Enemy enemy);
+    protected abstract void OnPlayerHit(PlayerData playerData, Vector3 hitPos, int damage);
 
     protected abstract void OnLevelUp(PlayerData playerData);
 

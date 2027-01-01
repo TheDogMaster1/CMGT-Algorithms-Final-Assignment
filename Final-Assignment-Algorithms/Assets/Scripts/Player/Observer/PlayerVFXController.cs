@@ -13,7 +13,7 @@ public class PlayerVFXController : PlayerObserver
         _animator = GetComponentInChildren<Animator>();
     }
 
-    protected override void OnPlayerHit(PlayerData playerData, Enemy enemy)
+    protected override void OnPlayerHit(PlayerData playerData, Vector3 hitPos, int damage)
     {
         if (playerData.invulnerable) return;
         _animator.Play("PlayerHit");

@@ -11,7 +11,7 @@ namespace CMGTSA.FSM
         private Transform target;
 
         private Enemy enemy;
-        public AoEAttackFSM(BossBlackBoard pBossBlackboard, AbstractEnemyMovingStrategy movingStrategy, Enemy pEnemy)
+        public AoEAttackFSM(BossBlackboard pBossBlackboard, AbstractEnemyMovingStrategy movingStrategy, Enemy pEnemy)
         {
             bossBlackboard = pBossBlackboard;
             transform = bossBlackboard.stateOwnerTransform;
@@ -24,6 +24,9 @@ namespace CMGTSA.FSM
 
             moveToAttackState.transitions.Add(new Transition(InAttackRange, aoEAttackState));
             aoEAttackState.transitions.Add(new Transition(aoEAttackState.FinishedAttacking, idleState));
+            idleState.transitions.Add(new Transition(idleState.IdleTimeReached, idleState));
+
+            idleState.onExit += SetExitTrue;
         }
 
         public override void Enter()
@@ -35,7 +38,7 @@ namespace CMGTSA.FSM
 
         private bool InAttackRange()
         {
-            return Vector3.Distance(transform.position, target.position) < bossBlackboard.aoEAttackDistance;
+            return Vector3.Distance(transform.position, target.position) < bossBlackboard.aoEAttackDistance / 2;
         }
     }
 }

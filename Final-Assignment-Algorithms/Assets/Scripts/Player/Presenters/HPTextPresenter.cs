@@ -5,7 +5,7 @@ public class HPTextPresenter : PlayerObserver
 {
     [SerializeField]
     private TextMeshProUGUI healthText;
-    protected override void OnPlayerHit(PlayerData playerData, Enemy enemy)
+    protected override void OnPlayerHit(PlayerData playerData, Vector3 hitPos, int damage)
     {
         if (healthText != null)
         {

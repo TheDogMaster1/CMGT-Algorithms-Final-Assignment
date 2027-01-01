@@ -10,7 +10,7 @@ public class HPBarPresenter : PlayerObserver
     private Image hpBarWhite;
     [SerializeField]
     private float hpBarWhiteDecreaseSpeed;
-    protected override void OnPlayerHit(PlayerData playerData, Enemy enemy)
+    protected override void OnPlayerHit(PlayerData playerData, Vector3 hitPos, int damage)
     {
         ChangeHP(playerData);
         StartCoroutine(ChangeHPWhite(playerData));

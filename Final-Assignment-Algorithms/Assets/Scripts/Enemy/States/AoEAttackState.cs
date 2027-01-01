@@ -12,9 +12,7 @@ namespace CMGTSA.FSM
         private float attackStartTime;
         private bool attacked = false;
 
-        public static Action onAoEAttackStart;
-        public static Action<Enemy> onAttackSucces;
-        public AoEAttackState(BossBlackBoard pBlackBoard, Transform pTarget, Enemy pEnemy) 
+        public AoEAttackState(BossBlackboard pBlackBoard, Transform pTarget, Enemy pEnemy) 
         { 
             bossBlackboard = pBlackBoard;
             transform = pBlackBoard.stateOwnerTransform;
@@ -27,24 +25,24 @@ namespace CMGTSA.FSM
             base.Enter();
             attackStartTime = Time.time;
             attacked = false;
-            onAoEAttackStart?.Invoke();
+            onAttackStart?.Invoke("AoEAttack");
         }
 
         public override void Step()
         {
             base.Step();
-            if (!attacked && Time.time > attackStartTime + 1 + (2 / 3))
+            if (!attacked && Time.time > attackStartTime + bossBlackboard.aoEAttackTime)
             {
                 if (Vector3.Distance(transform.position, target.position) < bossBlackboard.aoEAttackDistance)
                 {
-                    onAttackSucces?.Invoke(enemy);
+                    EventBus<PlayerHitEvent>.Publish(new PlayerHitEvent(transform.position, enemy.DamageData.damage));
                 }
                 attacked = true;
             }
         }
         public bool FinishedAttacking()
         {
-            return Time.time > attackStartTime + bossBlackboard.aoEAttackDuration;
+            return Time.time > attackStartTime + bossBlackboard.aoEAnimationDuration;
         }
     }
 }

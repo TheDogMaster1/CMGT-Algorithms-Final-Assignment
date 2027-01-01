@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 5399086392492777610}
   - component: {fileID: 3464457699281317988}
   - component: {fileID: 2884784135927415640}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: Health
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -86,7 +86,7 @@ GameObject:
   - component: {fileID: 6252565529005275789}
   - component: {fileID: 4797565958951979955}
   - component: {fileID: 5436059029941545811}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: HealthWhite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -161,7 +161,7 @@ GameObject:
   - component: {fileID: 7561805234551631792}
   - component: {fileID: 7486912791014545207}
   - component: {fileID: 8300485757726900264}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: HealthSide
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -239,7 +239,7 @@ GameObject:
   - component: {fileID: 1836170753349640034}
   - component: {fileID: 3868869171622058573}
   - component: {fileID: 3790625447257515023}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EnemyCanvas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -370,7 +370,7 @@ GameObject:
   - component: {fileID: 5237464211290116437}
   - component: {fileID: 3499272097973921580}
   - component: {fileID: 6168338259007990632}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: HealthText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -505,7 +505,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6389038094695141107}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: HealthBar
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -547,7 +547,7 @@ GameObject:
   - component: {fileID: 7820904081747671218}
   - component: {fileID: 5913420008407148646}
   - component: {fileID: 7463512807676829810}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: EnemyInventoryController
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -620,7 +620,7 @@ GameObject:
   - component: {fileID: 7163018695272239805}
   - component: {fileID: 3711451649966669537}
   - component: {fileID: 921549971315095736}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Slime
   m_TagString: Enemy
   m_Icon: {fileID: 0}
@@ -768,7 +768,6 @@ MonoBehaviour:
   attackInterval: 0.5
   distanceThreshold: 0.1
   target: {fileID: 0}
-  SpawnPoint: {x: 0, y: 0, z: 0}
   waitingTime: 1
   attackRange: 1
   chaseRange: 5
@@ -814,7 +813,7 @@ GameObject:
   - component: {fileID: 3151182413944896490}
   - component: {fileID: 2614473945424482837}
   - component: {fileID: 8448352433462381920}
-  m_Layer: 5
+  m_Layer: 7
   m_Name: HealthEmpty
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -890,7 +889,7 @@ GameObject:
   - component: {fileID: 6162470564116146842}
   - component: {fileID: 559595447247106186}
   - component: {fileID: 5603885784787266117}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Sprite
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1007,7 +1006,7 @@ GameObject:
   m_Component:
   - component: {fileID: 5753933647671817919}
   - component: {fileID: 3487629127625584993}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: HitBox
   m_TagString: Enemy
   m_Icon: {fileID: 0}
